@@ -1,0 +1,24 @@
+# CLAUDE.md: Jurani Clinic website
+
+## Rules for this repo
+- Single source of truth: `content/practice.json`. Never hard-code clinic facts in components.
+- The clinic does NOT allow online self-scheduling. Every "book" button opens a request (`openRequest`), and copy must say the front office calls or texts to confirm. Never promise a specific time.
+- Never collect symptoms, date of birth, SSN, member IDs or payment details. No analytics or ad pixels.
+- Medicare facts must come from Medicare.gov and carry a source line. Keep any insurance-agency branding off this site.
+- Do not name Dr. Paterno S. Jurani anywhere on the site. The ownership story is: Dr. Rosalita Jurani and her husband started the clinic in the 1980s; current owners since 2016.
+- Dr. Rosalita Jurani is the **pediatrician** (newborn to 18). Do not call her a family physician or claim board certification unless the clinic confirms it.
+- Phones: main (702) 258-4900, text (702) 506-4750, fax (702) 534-4610. The old (775) 363-0695 number was a PatientPop tracking line; don't use it.
+
+## Layout
+- `app/` pages and API routes (`/api/request`, `/api/chat`), `robots.ts`, `sitemap.ts`, `llms.txt`.
+- `components/` server components; `components/client/` interactive pieces (RequestDialog, ChatWidget, SmallBits, SiteBehaviors).
+- `lib/` practice helpers, JSON-LD schema, GHL client, request handler, assistant brief and tools.
+
+## Open items from the clinic questionnaire (12/9/2026)
+- Year the clinic opened (written as "198_").
+- "I chose the 3rd, it has the logo": get the logo file and which design option they mean.
+- New provider headshots; bios for Dayco and Ferrer.
+- Confirm Tdap is offered; confirm Dr. Jurani's board certification wording.
+- Privacy officer, Section 1557 coordinator and the clinic's Notice of Privacy Practices.
+- New patient form: printable form to bring in, or eClinicalWorks portal link (no patient data through this site).
+- Facebook page link once created; Google Business Profile transfer from PatientPop.

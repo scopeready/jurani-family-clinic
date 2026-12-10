@@ -1,0 +1,630 @@
+{
+  "name": "Jurani Clinic",
+  "alternateName": "Jurani Family Clinic",
+  "tagline": "Family Medicine · Las Vegas",
+  "siteUrl": "https://www.juranifamilyclinic.com",
+  "description": "Family medicine practice in Las Vegas caring for children, adults and seniors since the 1980s. Pediatric care with Dr. Rosalita Jurani, MD, plus family nurse practitioners. Medicare, Medicaid and most major plans accepted.",
+  "phone": "(702) 258-4900",
+  "phoneE164": "+17022584900",
+  "address": {
+    "street": "633 N Decatur Blvd, Suite A",
+    "city": "Las Vegas",
+    "state": "NV",
+    "zip": "89107",
+    "country": "US",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=633+N+Decatur+Blvd+Suite+A+Las+Vegas+NV+89107"
+  },
+  "timezone": "America/Los_Angeles",
+  "hours": [
+    {
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "opens": "08:00",
+      "closes": "17:00"
+    }
+  ],
+  "acceptingNewPatients": true,
+  "rating": {
+    "value": 4.95,
+    "approxCount": 278,
+    "source": "testimonials on the clinic's current website",
+    "url": "https://www.juranifamilyclinic.com/testimonials"
+  },
+  "yearsLabel": "Since the 1980s",
+  "medicalSpecialty": [
+    "PrimaryCare",
+    "Pediatric"
+  ],
+  "providers": [
+    {
+      "slug": "rosalita-jurani-md",
+      "key": "jurani",
+      "name": "Rosalita Jurani, MD",
+      "givenName": "Rosalita",
+      "familyName": "Jurani",
+      "suffix": "MD",
+      "short": "Dr. Jurani",
+      "initials": "RJ",
+      "role": "Pediatrician",
+      "jobTitle": "Pediatrician",
+      "lead": true,
+      "facts": [
+        "Pediatrics and adolescent medicine",
+        "Sees newborns, children and teens up to age 18",
+        "More than four decades caring for children",
+        "Doctor of Medicine, Cebu Institute of Medicine",
+        "Pediatrics residency, Brooklyn Methodist Hospital (New York)",
+        "Member, Pediatric Society of Las Vegas and Philippine Medical Association of Nevada"
+      ],
+      "bio": "Dr. Rosalita Jurani is the pediatrician at Jurani Clinic, the practice she started in Las Vegas in the 1980s. She cares for newborns, children and teens up to age 18 and has more than four decades of experience caring for children. After earning her medical degree at Cebu Institute of Medicine, she trained in New York, including an internship at Kenmore Mercy Hospital and a pediatrics residency at Brooklyn Methodist Hospital. She is a member of the Pediatric Society of Las Vegas and the Philippine Medical Association of Nevada.",
+      "alumniOf": "Cebu Institute of Medicine",
+      "memberOf": [
+        "Pediatric Society of Las Vegas",
+        "Philippine Medical Association of Nevada"
+      ],
+      "ages": "Children and teens, newborn to 18",
+      "languages": [
+        "English"
+      ],
+      "npi": "1477632685"
+    },
+    {
+      "slug": "niberonofer-dayco-aprn",
+      "key": "dayco",
+      "name": "Niberonofer Dayco, APRN",
+      "givenName": "Niberonofer",
+      "familyName": "Dayco",
+      "suffix": "APRN",
+      "short": "Dayco",
+      "initials": "ND",
+      "role": "Family nurse practitioner",
+      "jobTitle": "Family nurse practitioner",
+      "facts": [
+        "Family nurse practitioner (APRN)",
+        "Sees adults and children age 5 and up",
+        "Speaks English and Tagalog"
+      ],
+      "bio": "Niberonofer Dayco is a family nurse practitioner at Jurani Clinic who cares for adults and children age 5 and up, and speaks English and Tagalog. Patients often mention Dayco in their testimonials as attentive, thorough and kind.",
+      "ages": "Adults, and children age 5 and up",
+      "languages": [
+        "English",
+        "Tagalog"
+      ],
+      "npi": "1598161234"
+    },
+    {
+      "slug": "gerianne-ferrer-fnp",
+      "key": "ferrer",
+      "name": "Gerianne Ferrer, MSN, FNP-C, APRN",
+      "givenName": "Gerianne",
+      "familyName": "Ferrer",
+      "suffix": "MSN, FNP-C, APRN",
+      "short": "Ferrer",
+      "initials": "GF",
+      "role": "Family nurse practitioner",
+      "jobTitle": "Family nurse practitioner",
+      "facts": [
+        "Board-certified family nurse practitioner (FNP-C)",
+        "Master of Science in Nursing",
+        "Sees adults and teens age 12 and up"
+      ],
+      "bio": "Gerianne Ferrer, MSN, FNP-C, APRN, is a board-certified family nurse practitioner at Jurani Clinic who cares for adults and teens age 12 and up. Patients frequently describe Ferrer as someone who takes time to listen.",
+      "ages": "Adults, and teens age 12 and up",
+      "languages": [
+        "English"
+      ],
+      "npi": "1770203747"
+    }
+  ],
+  "insurance": [
+    "Aetna",
+    "Ambetter from SilverSummit",
+    "Anthem Blue Cross Blue Shield",
+    "CareSource (Medicaid)",
+    "Cigna",
+    "Culinary Health Fund",
+    "GEHA",
+    "Intermountain Healthcare (Medicare Advantage)",
+    "Medicaid",
+    "Medicare",
+    "Molina Healthcare (Medicaid)",
+    "PHCS",
+    "Prominence",
+    "SilverSummit (Medicaid)",
+    "TrustMark",
+    "UFCW",
+    "UnitedHealthcare"
+  ],
+  "insuranceAliases": {
+    "humana": null,
+    "wellcare": null,
+    "devoted": null,
+    "scan": null,
+    "champion": null,
+    "health plan of nevada": null,
+    "hpn": null,
+    "aetna medicare": null,
+    "aarp": null,
+    "uhc": "UnitedHealthcare",
+    "united": "UnitedHealthcare",
+    "anthem": "Anthem Blue Cross Blue Shield",
+    "blue cross": "Anthem Blue Cross Blue Shield",
+    "bcbs": "Anthem Blue Cross Blue Shield",
+    "ambetter": "Ambetter from SilverSummit",
+    "silver summit": "SilverSummit (Medicaid)",
+    "silversummit": "SilverSummit (Medicaid)",
+    "molina": "Molina Healthcare (Medicaid)",
+    "caresource": "CareSource (Medicaid)",
+    "care source": "CareSource (Medicaid)",
+    "intermountain": "Intermountain Healthcare (Medicare Advantage)",
+    "culinary": "Culinary Health Fund",
+    "self pay": "Self-pay ($100 per visit)",
+    "cash": "Self-pay ($100 per visit)"
+  },
+  "visitTypes": [
+    {
+      "name": "Sick visit",
+      "hint": "Cold, flu, infections, new symptoms"
+    },
+    {
+      "name": "Annual physical",
+      "hint": "Head-to-toe yearly exam"
+    },
+    {
+      "name": "Medicare wellness visit",
+      "hint": "$0 prevention plan on Medicare*"
+    },
+    {
+      "name": "Well-child exam",
+      "hint": "Checkups for newborns to age 18"
+    },
+    {
+      "name": "Vaccines",
+      "hint": "Flu, Tdap and childhood vaccines"
+    },
+    {
+      "name": "Follow-up visit",
+      "hint": "Ongoing conditions, test results"
+    },
+    {
+      "name": "Virtual visit",
+      "hint": "Video or phone visit"
+    },
+    {
+      "name": "Medical weight loss",
+      "hint": "Provider-guided consult"
+    },
+    {
+      "name": "Women's health screening",
+      "hint": "Including Pap smears"
+    },
+    {
+      "name": "Allergy evaluation",
+      "hint": "Seasonal and other allergies"
+    },
+    {
+      "name": "Something else",
+      "hint": "Tell us when we call"
+    }
+  ],
+  "quickVisits": [
+    "Sick visit",
+    "Well-child exam",
+    "Annual physical",
+    "Medicare wellness visit",
+    "Virtual visit",
+    "Something else"
+  ],
+  "services": [
+    {
+      "slug": "primary-care",
+      "name": "Primary care",
+      "title": "Primary Care Doctor in Las Vegas",
+      "image": "bp",
+      "imageAlt": "Clinician checking a smiling senior man's blood pressure",
+      "visit": "Sick visit",
+      "short": "Sick visits, follow-ups and ongoing care for conditions like high blood pressure, diabetes and cholesterol.",
+      "summary": "Jurani Clinic provides primary care in Las Vegas for adults, seniors and children: sick visits, follow-ups and ongoing care for conditions like high blood pressure, diabetes and high cholesterol, with on-site lab draws and EKGs. Same-day visits are usually available, and walk-ins are welcome when a provider is free.",
+      "expect": [
+        "We review your health history, medications and concerns.",
+        "Your provider examines you and explains what they find in plain language.",
+        "Together you agree on a plan, including any labs, referrals or follow-up visits."
+      ],
+      "whoFor": "Anyone who wants one trusted team for everyday health needs and ongoing conditions, from young adults to seniors.",
+      "faqs": [
+        {
+          "q": "Can I be seen the same day?",
+          "a": "Usually, yes. We can usually see patients the same day, and walk-ins are welcome when a provider is available. Calling first is the best way to be seen quickly."
+        },
+        {
+          "q": "Do you do lab work and EKGs in the office?",
+          "a": "Yes. We do lab draws and EKGs on site."
+        }
+      ]
+    },
+    {
+      "slug": "well-child-exams",
+      "name": "Well-child exams",
+      "title": "Well-Child Exams in Las Vegas",
+      "image": "child",
+      "imageAlt": "Toddler laughing on her mother's lap during an ear check",
+      "visit": "Well-child exam",
+      "short": "Checkups for newborns, children and teens with our pediatrician, Dr. Jurani, with vaccines kept on schedule.",
+      "summary": "Jurani Clinic offers well-child exams in Las Vegas for newborns, children and teens up to age 18 with our pediatrician, Dr. Rosalita Jurani, who has more than four decades of experience caring for children. We check growth and development and keep vaccines on schedule. Call or send a request to schedule.",
+      "expect": [
+        "We check height, weight and development milestones.",
+        "Your child's provider does a head-to-toe exam and answers your questions.",
+        "We review which vaccines are due and talk through any concerns."
+      ],
+      "whoFor": "Parents of infants, children and teens who want a family doctor who knows the whole family.",
+      "faqs": [
+        {
+          "q": "Do you see newborns and infants?",
+          "a": "Yes. Dr. Jurani, our pediatrician, sees newborns, children and teens up to age 18. Our nurse practitioners also see older children: Dayco from age 5 and Ferrer from age 12."
+        },
+        {
+          "q": "Do you take part in Vaccines for Children (VFC)?",
+          "a": "Yes. Ask us about VFC eligibility when you call or send a request."
+        }
+      ]
+    },
+    {
+      "slug": "vaccines",
+      "name": "Vaccines",
+      "title": "Vaccines for Adults and Kids in Las Vegas",
+      "image": "vaccine",
+      "imageAlt": "Patient smiling as a bandage is placed after a vaccine",
+      "visit": "Vaccines",
+      "short": "Flu shots, Tdap and recommended childhood vaccines. We take part in the Vaccines for Children (VFC) program.",
+      "summary": "Jurani Clinic offers flu shots, Tdap and recommended childhood vaccines in Las Vegas, and takes part in the Vaccines for Children (VFC) program. We do not currently offer COVID-19, shingles or pneumonia vaccines. Call or send a request to schedule.",
+      "expect": [
+        "We review your vaccine history and what's recommended for your age and health.",
+        "Your vaccine is given in a quick visit.",
+        "We update your records and let you know when your next one is due."
+      ],
+      "whoFor": "Children who need vaccines on schedule and adults keeping up with recommended vaccines.",
+      "faqs": [
+        {
+          "q": "Which vaccines do you offer?",
+          "a": "Flu shots, Tdap and recommended childhood vaccines. We take part in the Vaccines for Children (VFC) program. We do not currently offer COVID-19, shingles or pneumonia vaccines."
+        },
+        {
+          "q": "Can my child get vaccines at the well-child visit?",
+          "a": "Usually, yes. Tell us when you request the visit so we can have them ready."
+        }
+      ]
+    },
+    {
+      "slug": "medical-weight-loss",
+      "name": "Medical weight loss",
+      "title": "Medical Weight Loss in Las Vegas",
+      "image": "weight",
+      "imageAlt": "Man reviewing a wellness plan on a tablet with his clinician",
+      "visit": "Medical weight loss",
+      "short": "A provider-guided plan built around your health and goals. Prescription options depend on your insurance.",
+      "summary": "Jurani Clinic offers medical weight loss in Las Vegas: a provider-guided plan built around your health, your goals and what is realistic for your life. Whether a prescription is part of your plan depends on your health and your insurance coverage. The first step is a consultation.",
+      "expect": [
+        "We review your health history, current medications and goals.",
+        "Your provider recommends a plan that fits your health and lifestyle.",
+        "Regular follow-ups track your progress and adjust the plan."
+      ],
+      "whoFor": "Adults who want medical guidance and accountability for reaching a healthier weight.",
+      "faqs": [
+        {
+          "q": "Is medical weight loss covered by insurance?",
+          "a": "It depends on your plan. Whether a prescription is part of your plan also depends on your insurance coverage. Call us and we will help you check."
+        }
+      ]
+    },
+    {
+      "slug": "virtual-visits",
+      "name": "Virtual visits",
+      "title": "Virtual Doctor Visits in Las Vegas",
+      "visit": "Virtual visit",
+      "icon": "video",
+      "short": "See your provider by video through eClinicalWorks, or by phone, without leaving home.",
+      "summary": "Jurani Clinic offers virtual visits by video through eClinicalWorks, or by phone, for patients in Nevada. They work well for follow-ups, medication questions and many minor concerns. Call or send a request and we will set it up.",
+      "expect": [
+        "Send a request or call, and tell us you would like a virtual visit.",
+        "We confirm your time and explain how to join by video or phone.",
+        "Your provider sees you and arranges any follow-up or in-office visit if needed."
+      ],
+      "whoFor": "Patients who want a quick follow-up or can’t easily come into the office.",
+      "faqs": [
+        {
+          "q": "How do virtual visits work?",
+          "a": "We use eClinicalWorks for video visits, or we can do the visit by phone. The front office explains how to join when we confirm your time."
+        }
+      ]
+    },
+    {
+      "slug": "preventive-care",
+      "name": "Preventive care",
+      "title": "Preventive Care in Las Vegas",
+      "visit": "Medicare wellness visit",
+      "icon": "shield",
+      "short": "Screenings and health checks that catch problems early, including Medicare yearly Wellness visits.",
+      "summary": "Jurani Clinic provides preventive care in Las Vegas, including health screenings, risk checks and Medicare yearly Wellness visits, so problems are found early when they're easier to treat. Book online or call to schedule.",
+      "expect": [
+        "We review your history and which screenings are due.",
+        "You get a personalized prevention plan.",
+        "We schedule any tests or follow-ups you need."
+      ],
+      "whoFor": "Adults and seniors who want to stay ahead of their health, including people on Medicare.",
+      "faqs": [
+        {
+          "q": "Is a Medicare yearly Wellness visit the same as a physical?",
+          "a": "No. It's a conversation-based visit to build your prevention plan, covered once every 12 months, and you pay nothing if your provider accepts assignment. Original Medicare doesn't cover routine physicals. (Source: Medicare.gov)"
+        }
+      ]
+    },
+    {
+      "slug": "physicals",
+      "name": "Comprehensive physicals",
+      "title": "Annual Physicals in Las Vegas",
+      "visit": "Annual physical",
+      "icon": "pulse",
+      "short": "Head-to-toe annual exams with lab review and a plan you understand.",
+      "summary": "Jurani Clinic offers comprehensive annual physicals in Las Vegas: a head-to-toe exam, a review of your labs and a clear plan for the year ahead. Book online or call to schedule.",
+      "expect": [
+        "We review your history, medications and any concerns.",
+        "Your provider does a full exam; lab draws and EKGs can be done right in the office.",
+        "We go over results and next steps in plain language."
+      ],
+      "whoFor": "Adults who want a yearly check of their overall health.",
+      "faqs": [
+        {
+          "q": "Does Medicare cover an annual physical?",
+          "a": "Original Medicare doesn't cover routine physicals, but it covers a yearly Wellness visit once every 12 months. Medicare Advantage plans may include more. (Source: Medicare.gov)"
+        }
+      ]
+    },
+    {
+      "slug": "womens-health-screenings",
+      "name": "Women's health screenings",
+      "title": "Women's Health Screenings in Las Vegas",
+      "visit": "Women's health screening",
+      "icon": "venus",
+      "short": "Routine screenings for women, including Pap smears, with providers who take time to listen.",
+      "summary": "Jurani Clinic offers routine women’s health screenings in Las Vegas, including Pap smears, in a private, respectful setting. Call or send a request to schedule.",
+      "expect": [
+        "We review your history and which screenings are due.",
+        "Your provider performs the screening in a private, respectful setting.",
+        "We explain results and arrange referrals if needed."
+      ],
+      "whoFor": "Women who want routine screenings with a family doctor they trust.",
+      "faqs": [
+        {
+          "q": "Do you do Pap smears?",
+          "a": "Yes. Pap smears are done in the office."
+        }
+      ]
+    },
+    {
+      "slug": "allergy-evaluation",
+      "name": "Allergy evaluation",
+      "title": "Allergy Evaluation in Las Vegas",
+      "visit": "Allergy evaluation",
+      "icon": "leaf",
+      "short": "Find out what’s behind sneezing, itching or seasonal symptoms and get a plan to feel better. Evaluation only; no allergy shots.",
+      "summary": "Jurani Clinic offers allergy evaluations in Las Vegas to find out what’s behind sneezing, itching or seasonal symptoms and build a plan to help you feel better. We provide evaluation only and do not give allergy shots. Call or send a request to schedule.",
+      "expect": [
+        "We talk through your symptoms and when they happen.",
+        "Your provider examines you and recommends next steps.",
+        "You leave with a plan and know when to follow up."
+      ],
+      "whoFor": "Children and adults with seasonal or year-round allergy symptoms.",
+      "faqs": [
+        {
+          "q": "Do you give allergy shots?",
+          "a": "No. We provide allergy evaluations and a treatment plan, and can refer you if you need allergy shots."
+        }
+      ]
+    },
+    {
+      "slug": "labs-and-ekg",
+      "name": "Lab draws & EKG",
+      "title": "Lab Draws and EKG in Las Vegas",
+      "visit": "Follow-up visit",
+      "icon": "flask",
+      "short": "Blood draws and EKGs done right in our office, so you don’t need a separate trip.",
+      "summary": "Jurani Clinic does lab draws and EKGs on site in Las Vegas, so most patients don’t need a separate trip to a lab. When your results come in, we call you to schedule a follow-up visit.",
+      "expect": [
+        "Your provider orders the tests you need.",
+        "We draw blood or do your EKG in the office.",
+        "When results come in, we call you to schedule a follow-up visit."
+      ],
+      "whoFor": "Patients who need routine labs or a heart rhythm check as part of their care.",
+      "faqs": [
+        {
+          "q": "How do I get my test results?",
+          "a": "Once we receive your results, we call you to schedule a follow-up visit to go over them."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Are you accepting new patients?",
+      "a": "Yes. New patients of all ages are welcome, from newborns to seniors. Call (702) 258-4900, text (702) 506-4750, or send a request online and we will call you back to confirm a time."
+    },
+    {
+      "q": "Can I book online?",
+      "a": "Send us a request online, by chat or by text at (702) 506-4750 with the day and time you prefer, and our front office will call or text you to confirm. You can also call (702) 258-4900."
+    },
+    {
+      "q": "Do you take walk-ins or same-day visits?",
+      "a": "We can usually see patients the same day, and walk-ins are welcome when a provider is available. Calling first is the best way to be seen quickly."
+    },
+    {
+      "q": "Do you accept Medicare?",
+      "a": "Yes. We accept Original Medicare and Intermountain Healthcare Medicare Advantage plans. If you have a different Medicare Advantage plan, call us to check."
+    },
+    {
+      "q": "Which insurance plans do you take?",
+      "a": "Aetna, Ambetter from SilverSummit, Anthem Blue Cross Blue Shield, Cigna, Culinary Health Fund, GEHA, Intermountain Healthcare, Medicare, PHCS, Prominence, TrustMark, UFCW and UnitedHealthcare. For Medicaid we accept straight Medicaid, Molina, Anthem, UnitedHealthcare, CareSource and SilverSummit. Self-pay visits are $100."
+    },
+    {
+      "q": "What are your hours?",
+      "a": "Monday through Friday, 8:00 AM to 5:00 PM. Closed Saturday and Sunday. After hours, our answering service takes your call."
+    },
+    {
+      "q": "Who sees children?",
+      "a": "Dr. Rosalita Jurani, our pediatrician, sees newborns, children and teens up to age 18. Nurse practitioner Dayco sees children from age 5, and nurse practitioner Ferrer sees teens from age 12."
+    },
+    {
+      "q": "What should I bring to my first visit?",
+      "a": "Bring a valid photo ID, your insurance card and a list of your medications. Please arrive 15 to 30 minutes early."
+    },
+    {
+      "q": "Do you speak Spanish or Tagalog?",
+      "a": "Yes. Our front office staff speak English and Spanish, and nurse practitioner Dayco speaks English and Tagalog."
+    },
+    {
+      "q": "Is the Medicare yearly Wellness visit the same as a physical?",
+      "a": "No. It is a conversation-based visit to build your prevention plan, covered once every 12 months, and you pay nothing if your provider accepts assignment. Original Medicare doesn’t cover routine physicals. (Source: Medicare.gov)"
+    }
+  ],
+  "reviewThemes": [
+    {
+      "title": "\"They listen and don't rush\"",
+      "text": "The most common theme: providers take their time, answer every question and explain things clearly."
+    },
+    {
+      "title": "Friendly, caring staff",
+      "text": "The front desk, medical assistants and nurses are described as polite, helpful and welcoming."
+    },
+    {
+      "title": "Quick, easy access",
+      "text": "Patients mention same-day visits and short waits once they arrive."
+    },
+    {
+      "title": "Patients for years",
+      "text": "Many reviewers have trusted the clinic with their family's care for years, some across generations."
+    }
+  ],
+  "legacyRedirects": [
+    [
+      "/service/primary-care",
+      "/services/primary-care"
+    ],
+    [
+      "/service/preventive-care",
+      "/services/preventive-care"
+    ],
+    [
+      "/service/vaccines",
+      "/services/vaccines"
+    ],
+    [
+      "/service/medical-weight-loss",
+      "/services/medical-weight-loss"
+    ],
+    [
+      "/service/allergy-evaluation",
+      "/services/allergy-evaluation"
+    ],
+    [
+      "/service/womens-health-screenings",
+      "/services/womens-health-screenings"
+    ],
+    [
+      "/service/comprehensive-physicals",
+      "/services/physicals"
+    ],
+    [
+      "/service/well-child-exams",
+      "/services/well-child-exams"
+    ],
+    [
+      "/provider/rosalita-jurani-md",
+      "/providers/rosalita-jurani-md"
+    ],
+    [
+      "/provider/niberonofer-dayco-aprn",
+      "/providers/niberonofer-dayco-aprn"
+    ],
+    [
+      "/provider/gerianne-a-ferrer-msn-fnp-c-aprn",
+      "/providers/gerianne-ferrer-fnp"
+    ],
+    [
+      "/contact-us",
+      "/contact"
+    ],
+    [
+      "/location/las-vegas-nv",
+      "/contact"
+    ],
+    [
+      "/testimonials",
+      "/reviews"
+    ],
+    [
+      "/your-privacy",
+      "/privacy"
+    ],
+    [
+      "/our-terms",
+      "/terms"
+    ],
+    [
+      "/accessibility-statement",
+      "/accessibility"
+    ]
+  ],
+  "textPhone": "(702) 506-4750",
+  "textPhoneE164": "+17025064750",
+  "fax": "(702) 534-4610",
+  "groupNpi": "1295711372",
+  "legalName": "JURANI LLC",
+  "languages": {
+    "staff": [
+      "English",
+      "Spanish"
+    ],
+    "all": [
+      "English",
+      "Spanish",
+      "Tagalog"
+    ]
+  },
+  "wheelchairAccessible": true,
+  "afterHours": "After hours, our answering service takes your call.",
+  "selfPay": {
+    "price": "$100",
+    "text": "Self-pay visits are $100 for new and established patients."
+  },
+  "arrive": "15 to 30 minutes early",
+  "bring": [
+    "A valid photo ID",
+    "Your insurance card",
+    "A list of your medications"
+  ],
+  "frontOffice": [
+    "Hazell",
+    "Yvonne"
+  ],
+  "booking": {
+    "mode": "request",
+    "note": "The clinic does not use online self-scheduling. Patients send a request (form, chat or text) and the front office calls or texts back to confirm."
+  },
+  "story": "Jurani Clinic was started in the 1980s by Dr. Rosalita Jurani and her husband. Since 2016 it has been owned and run by the current team, with Dr. Jurani still caring for the clinic’s youngest patients.",
+  "medicareMA": [
+    "Intermountain Healthcare"
+  ],
+  "medicaidPlans": [
+    "Medicaid (straight)",
+    "Molina Healthcare",
+    "Anthem",
+    "UnitedHealthcare",
+    "CareSource",
+    "SilverSummit"
+  ],
+  "bringSentence": "a valid photo ID, your insurance card and a list of your medications"
+}
