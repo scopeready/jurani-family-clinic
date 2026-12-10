@@ -8,7 +8,8 @@
 - Do not name Dr. Paterno S. Jurani anywhere on the site. The ownership story is: Dr. Rosalita Jurani and her husband started the clinic in the 1980s; current owners since 2016.
 - Dr. Rosalita Jurani is the **pediatrician** (newborn to 18). Do not call her a family physician or claim board certification unless the clinic confirms it.
 - Medicare Advantage: accepted only through the Intermountain Health network (Alignment, Anthem, Humana, SCAN, Select Health, UnitedHealthcare/AARP), per Intermountain's affiliate directory, where Dayco and Ferrer are listed. HealthSpring (formerly Cigna Medicare) is NOT in that network; don't list it unless the clinic shows a direct HealthSpring contract. Edit `medicareMA`, `maText` and `maPcpNote` in practice.json.
-- Phones: main (702) 258-4900, text (702) 506-4750, fax (702) 534-4610. The old (775) 363-0695 number was a PatientPop tracking line; don't use it.
+- Phones: main (702) 258-4900, text (702) 506-4750, fax (702) 534-4610. The old (775) 363-0695 number was a PatientPop tracking line; don't use it. Use only the numbers the clinic gave on its questionnaire, even where other directories differ.
+- Abhinav Sinha, MD no longer works at the clinic (still listed in Intermountain's directory). Never add him.
 
 ## Layout
 - `app/` pages and API routes (`/api/request`, `/api/chat`), `robots.ts`, `sitemap.ts`, `llms.txt`.
@@ -23,5 +24,3 @@
 - Privacy officer, Section 1557 coordinator and the clinic's Notice of Privacy Practices.
 - New patient form: printable form to bring in, or eClinicalWorks portal link (no patient data through this site).
 - Facebook page link once created; Google Business Profile transfer from PatientPop.
-- Fax: questionnaire says (702) 534-4610, Intermountain's directories show (702) 258-5006. Confirm which is current.
-- Intermountain's directory also lists Abhinav Sinha, MD (closed panel) at Jurani Clinic. Confirm whether he should be on the site.
