@@ -6,11 +6,10 @@ import { breadcrumbs, graph } from '@/lib/schema';
 
 export const metadata: Metadata = {
   title: 'Insurance We Accept',
-  description: 'Jurani Clinic accepts Medicare, Medicaid (Molina, Anthem, UnitedHealthcare, CareSource, SilverSummit), Aetna, Anthem Blue Cross Blue Shield, Cigna, Culinary Health Fund, GEHA and more. Self-pay visits are $100.',
+  description: 'Jurani Clinic accepts Medicare, Medicare Advantage through the Intermountain Health network (Alignment, Anthem, Humana, SCAN, Select Health, UnitedHealthcare), Medicaid, Aetna, Cigna, Culinary and more. Self-pay visits are $100.',
   alternates: { canonical: '/insurance' },
 };
 
-const commercial = practice.insurance.filter((i) => !/medicaid|^medicare$/i.test(i));
 
 export default function Insurance() {
   return (
@@ -22,11 +21,15 @@ export default function Insurance() {
       <section className="band"><div className="wrap two-col">
         <div className="prose">
           <h2 style={{ marginTop: 0 }}>Medicare</h2>
-          <p>We accept Original Medicare. For Medicare Advantage, we accept {practice.medicareMA.join(', ')} plans.</p>
+          <p>We accept Original Medicare.</p>
+          <h2>Medicare Advantage through the {practice.maNetwork} network</h2>
+          <p>Jurani Clinic is part of the {practice.maNetwork} network, so we accept Medicare Advantage plans from:</p>
+          <ul className="plist">{practice.medicareMA.map((p) => <li key={p}>{p}</li>)}</ul>
+          <p>{practice.maPcpNote} Have a different Medicare Advantage plan? Call us to check.</p>
           <h2>Medicaid</h2>
           <ul className="plist">{practice.medicaidPlans.map((p) => <li key={p}>{p}</li>)}</ul>
           <h2>Commercial and employer plans</h2>
-          <ul className="plist">{commercial.map((p) => <li key={p}>{p}</li>)}</ul>
+          <ul className="plist">{practice.commercialPlans.map((p) => <li key={p}>{p}</li>)}</ul>
           <p>Plans and networks change. Our front office confirms your exact plan when they call to confirm your visit.</p>
           <h2>Self-pay</h2>
           <p>{practice.selfPay.text}</p>

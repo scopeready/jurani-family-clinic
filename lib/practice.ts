@@ -32,6 +32,8 @@ export function hoursForDay(day: number) {
 export function matchInsurance(q: string): string | null | undefined {
   const s = (q || '').toLowerCase().trim();
   if (!s) return undefined;
+  const exact = data.insurance.find((i) => i.toLowerCase() === s);
+  if (exact) return exact;
   for (const [k, v] of Object.entries(data.insuranceAliases)) if (s.includes(k)) return v as string | null;
   return data.insurance.find((i) => i.toLowerCase().includes(s) || s.includes(i.toLowerCase().split(' ')[0])) || null;
 }

@@ -123,33 +123,53 @@
   ],
   "insurance": [
     "Aetna",
+    "Alignment Health Plan (Medicare Advantage)",
     "Ambetter from SilverSummit",
     "Anthem Blue Cross Blue Shield",
+    "Anthem Medicare Advantage",
     "CareSource (Medicaid)",
     "Cigna",
     "Culinary Health Fund",
     "GEHA",
-    "Intermountain Healthcare (Medicare Advantage)",
+    "Humana Medicare Advantage",
     "Medicaid",
     "Medicare",
     "Molina Healthcare (Medicaid)",
     "PHCS",
     "Prominence",
+    "SCAN Health Plan (Medicare Advantage)",
+    "Select Health Medicare",
     "SilverSummit (Medicaid)",
     "TrustMark",
     "UFCW",
-    "UnitedHealthcare"
+    "UnitedHealthcare",
+    "UnitedHealthcare / AARP Medicare Advantage"
   ],
   "insuranceAliases": {
-    "humana": null,
+    "healthspring": null,
+    "health spring": null,
+    "cigna medicare": null,
+    "cigna advantage": null,
     "wellcare": null,
     "devoted": null,
-    "scan": null,
     "champion": null,
+    "aetna medicare": null,
+    "prominence medicare": null,
     "health plan of nevada": null,
     "hpn": null,
-    "aetna medicare": null,
-    "aarp": null,
+    "kaiser": null,
+    "aarp": "UnitedHealthcare / AARP Medicare Advantage",
+    "uhc medicare": "UnitedHealthcare / AARP Medicare Advantage",
+    "united medicare": "UnitedHealthcare / AARP Medicare Advantage",
+    "unitedhealthcare medicare": "UnitedHealthcare / AARP Medicare Advantage",
+    "anthem medicare": "Anthem Medicare Advantage",
+    "humana": "Humana Medicare Advantage",
+    "scan": "SCAN Health Plan (Medicare Advantage)",
+    "alignment": "Alignment Health Plan (Medicare Advantage)",
+    "select health": "Select Health Medicare",
+    "selecthealth": "Select Health Medicare",
+    "intermountain": "Medicare Advantage plans through the Intermountain Health network",
+    "medicare advantage": "Medicare Advantage plans through the Intermountain Health network",
     "uhc": "UnitedHealthcare",
     "united": "UnitedHealthcare",
     "anthem": "Anthem Blue Cross Blue Shield",
@@ -161,7 +181,6 @@
     "molina": "Molina Healthcare (Medicaid)",
     "caresource": "CareSource (Medicaid)",
     "care source": "CareSource (Medicaid)",
-    "intermountain": "Intermountain Healthcare (Medicare Advantage)",
     "culinary": "Culinary Health Fund",
     "self pay": "Self-pay ($100 per visit)",
     "cash": "Self-pay ($100 per visit)"
@@ -463,11 +482,15 @@
     },
     {
       "q": "Do you accept Medicare?",
-      "a": "Yes. We accept Original Medicare and Intermountain Healthcare Medicare Advantage plans. If you have a different Medicare Advantage plan, call us to check."
+      "a": "Yes. We accept Original Medicare. For Medicare Advantage, we accept plans from Alignment Health Plan, Anthem Blue Cross and Blue Shield, Humana, SCAN Health Plan, Select Health and UnitedHealthcare (including AARP plans) through the Intermountain Health network. If you have a different Medicare Advantage plan, call us to check."
     },
     {
       "q": "Which insurance plans do you take?",
-      "a": "Aetna, Ambetter from SilverSummit, Anthem Blue Cross Blue Shield, Cigna, Culinary Health Fund, GEHA, Intermountain Healthcare, Medicare, PHCS, Prominence, TrustMark, UFCW and UnitedHealthcare. For Medicaid we accept straight Medicaid, Molina, Anthem, UnitedHealthcare, CareSource and SilverSummit. Self-pay visits are $100."
+      "a": "Commercial plans: Aetna, Ambetter from SilverSummit, Anthem Blue Cross Blue Shield, Cigna, Culinary Health Fund, GEHA, PHCS, Prominence, TrustMark, UFCW and UnitedHealthcare. Medicaid: straight Medicaid, Molina, Anthem, UnitedHealthcare, CareSource and SilverSummit. Medicare: Original Medicare, plus Medicare Advantage plans from Alignment, Anthem, Humana, SCAN, Select Health and UnitedHealthcare through the Intermountain Health network. Self-pay visits are $100."
+    },
+    {
+      "q": "Which Medicare Advantage plans do you accept?",
+      "a": "For Medicare Advantage, we accept plans from Alignment Health Plan, Anthem Blue Cross and Blue Shield, Humana, SCAN Health Plan, Select Health and UnitedHealthcare (including AARP plans) through the Intermountain Health network. With a Medicare Advantage HMO, choose Niberonofer Dayco, APRN, or Gerianne Ferrer, FNP-C, at Jurani Clinic as your primary care provider. Our front office can help you make the change."
     },
     {
       "q": "What are your hours?",
@@ -616,7 +639,12 @@
   },
   "story": "Jurani Clinic was started in the 1980s by Dr. Rosalita Jurani and her husband. Since 2016 it has been owned and run by the current team, with Dr. Jurani still caring for the clinic’s youngest patients.",
   "medicareMA": [
-    "Intermountain Healthcare"
+    "Alignment Health Plan",
+    "Anthem Blue Cross and Blue Shield",
+    "Humana",
+    "SCAN Health Plan",
+    "Select Health",
+    "UnitedHealthcare (including AARP plans)"
   ],
   "medicaidPlans": [
     "Medicaid (straight)",
@@ -626,5 +654,21 @@
     "CareSource",
     "SilverSummit"
   ],
-  "bringSentence": "a valid photo ID, your insurance card and a list of your medications"
+  "bringSentence": "a valid photo ID, your insurance card and a list of your medications",
+  "maNetwork": "Intermountain Health",
+  "maText": "For Medicare Advantage, we accept plans from Alignment Health Plan, Anthem Blue Cross and Blue Shield, Humana, SCAN Health Plan, Select Health and UnitedHealthcare (including AARP plans) through the Intermountain Health network.",
+  "maPcpNote": "With a Medicare Advantage HMO, choose Niberonofer Dayco, APRN, or Gerianne Ferrer, FNP-C, at Jurani Clinic as your primary care provider. Our front office can help you make the change.",
+  "commercialPlans": [
+    "Aetna",
+    "Ambetter from SilverSummit",
+    "Anthem Blue Cross Blue Shield",
+    "Cigna",
+    "Culinary Health Fund",
+    "GEHA",
+    "PHCS",
+    "Prominence",
+    "TrustMark",
+    "UFCW",
+    "UnitedHealthcare"
+  ]
 }

@@ -4,7 +4,7 @@ import { nextClinicDays, openRequest } from './events';
 
 type Props = {
   name: string; phone: string; textPhone: string; textE164: string; address: string; insurance: string[];
-  aliases: Record<string, string | null>; visitTypes: string[]; frontOffice: string[]; bring: string; arrive: string; selfPay: string;
+  aliases: Record<string, string | null>; visitTypes: string[]; frontOffice: string[]; bring: string; arrive: string; selfPay: string; maText: string; maPcpNote: string;
 };
 type Msg =
   | { id: number; kind: 'text'; role: 'u' | 'b'; text: string; warn?: boolean; typing?: boolean }
@@ -94,6 +94,7 @@ export default function ChatWidget(p: Props) {
 
   const matchIns = (q: string) => {
     const s = q.toLowerCase().trim(); if (!s) return undefined;
+    const exact = p.insurance.find((i) => i.toLowerCase() === s); if (exact) return exact;
     for (const [k, v] of Object.entries(p.aliases)) if (s.includes(k)) return v;
     return p.insurance.find((i) => i.toLowerCase().includes(s) || s.includes(i.toLowerCase().split(' ')[0])) || null;
   };
@@ -107,12 +108,13 @@ export default function ChatWidget(p: Props) {
     }
     if (has(t, 'walk in', 'walk-in', 'same day', 'same-day', 'today')) return bot(`We can usually see patients the same day, and walk-ins are welcome when a provider is free. Calling ${p.phone} first is the fastest way to be seen.`, ['Request an appointment', 'Hours & location']);
     if (has(t, 'new patient', 'first visit', 'bring', 'new here')) return bot(`Welcome! We're accepting new patients of all ages, from newborns to seniors. For your first visit, bring ${p.bring}, and arrive ${p.arrive}.`, ['Request an appointment', 'Do you take my insurance?']);
-    if (has(t, 'medicare', 'wellness', 'turning 65')) return bot("Yes, we accept Original Medicare, and Intermountain Healthcare is the Medicare Advantage plan we accept. Medicare covers a yearly Wellness visit once every 12 months, and you pay nothing if your provider accepts assignment. It's a prevention-planning visit, not a full physical (source: Medicare.gov).", ['Request a Medicare wellness visit', 'Do you take my insurance?']);
+    const carrier = has(t, 'healthspring', 'health spring', 'cigna', 'wellcare', 'devoted', 'champion', 'aetna', 'prominence', 'humana', 'scan', 'alignment', 'select health', 'aarp', 'anthem', 'united', 'uhc', 'kaiser');
+    if (!carrier && has(t, 'medicare', 'wellness', 'turning 65')) return bot(`Yes, we accept Original Medicare. ${p.maText} Medicare covers a yearly Wellness visit once every 12 months, and you pay nothing if your provider accepts assignment. It's a prevention-planning visit, not a full physical (source: Medicare.gov).`, ['Request a Medicare wellness visit', 'Do you take my insurance?']);
     if (has(t, 'cost', 'price', 'how much', 'self pay', 'self-pay', 'cash', 'no insurance', "don't have insurance", 'uninsured')) return bot(`${p.selfPay} If you have insurance, your cost depends on your plan. You can also ask us for a Good Faith Estimate.`, ['Request an appointment', 'Do you take my insurance?']);
-    if (has(t, 'insurance', 'take my', 'do you take', 'do you accept', 'medicaid', 'aetna', 'cigna', 'united', 'uhc', 'humana', 'molina', 'anthem', 'blue cross', 'ambetter', 'geha', 'trustmark', 'ufcw', 'phcs', 'prominence', 'silversummit', 'intermountain', 'wellcare', 'culinary', 'caresource')) {
+    if (has(t, 'insurance', 'take my', 'do you take', 'do you accept', 'medicaid', 'aetna', 'cigna', 'united', 'uhc', 'humana', 'molina', 'anthem', 'blue cross', 'ambetter', 'geha', 'trustmark', 'ufcw', 'phcs', 'prominence', 'silversummit', 'intermountain', 'wellcare', 'culinary', 'caresource', 'scan', 'alignment', 'select health', 'aarp', 'healthspring', 'health spring', 'devoted', 'champion')) {
       const m = matchIns(raw.replace(/do you (take|accept)|insurance|my|\?/gi, ''));
-      if (m) return bot(`Yes, we accept ${m}. Our front office confirms your exact plan when they call. Would you like to request a visit?`, ['Request an appointment', 'Something else']);
-      if (m === null) return bot(`I don't see that plan on our list. Please call ${p.phone}; we may still be able to help, and self-pay visits are $100.`, MAIN);
+      if (m) return bot(`Yes, we accept ${m}. ${/advantage|^select health/i.test(m) ? p.maPcpNote : 'Our front office confirms your exact plan when they call.'} Would you like to request a visit?`, ['Request an appointment', 'Something else']);
+      if (m === null) return bot(`I don't see that plan on our list. ${/medicare|advantage|healthspring|health spring|wellcare|devoted|champion|aetna/i.test(t) ? p.maText + ' ' : ''}Please call ${p.phone}; we may still be able to help, and self-pay visits are $100.`, MAIN);
       flow.current = { step: 'ins' }; return bot("Which insurance plan do you have? Type its name and I'll check.");
     }
     if (has(t, 'hour', 'open', 'close', 'weekend', 'saturday', 'sunday', 'after hours')) return bot(`We're open Monday through Friday, 8:00 AM to 5:00 PM, and closed on weekends. After hours, our answering service takes your call at ${p.phone}. We're at ${p.address}.`, ['Request an appointment', 'Something else']);

@@ -89,15 +89,15 @@ export function HeroVideo() {
   return null;
 }
 
-export function InsuranceChecker({ plans, aliases, phone }: { plans: string[]; aliases: Record<string, string | null>; phone: string }) {
+export function InsuranceChecker({ plans, aliases, phone, maText, maPcpNote }: { plans: string[]; aliases: Record<string, string | null>; phone: string; maText: string; maPcpNote: string }) {
   const [q, setQ] = useState('');
   const [res, setRes] = useState<{ ok: boolean; text: string; adv: boolean } | null>(null);
   const check = (v: string) => {
     const s = v.toLowerCase().trim(); if (!s) return setRes(null);
-    let m: string | null | undefined = undefined;
-    for (const [k, val] of Object.entries(aliases)) if (s.includes(k)) { m = val; break; }
+    let m: string | null | undefined = plans.find((i) => i.toLowerCase() === s);
+    if (m === undefined) for (const [k, val] of Object.entries(aliases)) if (s.includes(k)) { m = val; break; }
     if (m === undefined) m = plans.find((i) => i.toLowerCase().includes(s) || s.includes(i.toLowerCase().split(' ')[0])) || null;
-    const adv = /advantage|ppo|hmo|dual|d-snp|scan|humana|wellcare|devoted|champion/i.test(v);
+    const adv = /advantage|ppo|hmo|dual|d-snp|scan|humana|wellcare|devoted|champion|alignment|select health|selecthealth|aarp|healthspring|health spring|cigna medicare|intermountain|medicare /i.test(v) || /advantage|^select health/i.test(m || '');
     setRes(m ? { ok: true, text: m, adv } : { ok: false, text: v, adv });
   };
   return (
@@ -115,10 +115,10 @@ export function InsuranceChecker({ plans, aliases, phone }: { plans: string[]; a
         </div>
         <datalist id="insList">{plans.map((p) => <option key={p} value={p} />)}</datalist>
         <div className={`res${res ? (res.ok ? ' ok' : ' no') : ''}`} role="status" aria-live="polite">
-          {res && res.ok && <><b>Yes, we accept {res.text}.</b> {res.adv ? 'Our front office confirms your exact plan when they call. ' : ''}<button className="lnk" type="button" onClick={() => openRequest({})}>Request a visit →</button></>}
-          {res && !res.ok && <><b>&quot;{res.text}&quot; isn&apos;t on our list.</b> {res.adv ? 'For Medicare Advantage, we accept Intermountain Healthcare plans only. ' : ''}Please call {phone}; self-pay visits are $100, and we can help you find an option.</>}
+          {res && res.ok && <><b>Yes, we accept {res.text}.</b> {res.adv ? `${maPcpNote} ` : 'Our front office confirms your exact plan when they call. '}<button className="lnk" type="button" onClick={() => openRequest({})}>Request a visit →</button></>}
+          {res && !res.ok && <><b>&quot;{res.text}&quot; isn&apos;t on our list.</b> {res.adv ? `${maText} ` : ''}Please call {phone}; self-pay visits are $100, and we can help you find an option.</>}
         </div>
-        <p className="src">Medicare: we accept Original Medicare, and Intermountain Healthcare is the only Medicare Advantage plan we accept. Employer plans each have their own networks, so we confirm your exact plan before your visit.</p>
+        <p className="src">Medicare: we accept Original Medicare. {maText} Employer plans each have their own networks, so we confirm your exact plan before your visit.</p>
       </div>
     </div>
   );

@@ -33,7 +33,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main id="main">{children}</main>
         <Footer />
         <MobileBar />
-        <ChatWidget name={practice.name} phone={practice.phone} textPhone={practice.textPhone} textE164={practice.textPhoneE164} address={fullAddress} insurance={practice.insurance} aliases={practice.insuranceAliases as Record<string, string | null>} visitTypes={practice.visitTypes.map((v) => v.name)} frontOffice={practice.frontOffice} bring={practice.bringSentence} arrive={practice.arrive} selfPay={practice.selfPay.text} />
+        <ChatWidget name={practice.name} phone={practice.phone} textPhone={practice.textPhone} textE164={practice.textPhoneE164} address={fullAddress} insurance={practice.insurance} aliases={practice.insuranceAliases as Record<string, string | null>} visitTypes={practice.visitTypes.map((v) => v.name)} frontOffice={practice.frontOffice} bring={practice.bringSentence} arrive={practice.arrive} selfPay={practice.selfPay.text} maText={practice.maText} maPcpNote={practice.maPcpNote} />
         <RequestDialog visitTypes={practice.visitTypes} insurance={practice.insurance} providers={providers.map((p) => ({ key: p.key, name: p.name, minAge: p.key === 'dayco' ? 5 : p.key === 'ferrer' ? 12 : 0, adults: p.key !== 'jurani' }))} phone={practice.phone} phoneE164={practice.phoneE164} textPhone={practice.textPhone} textE164={practice.textPhoneE164} frontOffice={practice.frontOffice} bring={practice.bringSentence} arrive={practice.arrive} />
         <SiteBehaviors />
       </body>

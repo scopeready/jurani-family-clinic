@@ -33,7 +33,7 @@ export function MedicareBand() {
       <div>
         <div className="kick">Medicare patients welcome</div>
         <h2 id="mch">Turning 65 or already on Medicare? We make it simple.</h2>
-        <p className="lede">We accept Original Medicare, and Intermountain Healthcare is the Medicare Advantage plan we accept. Two preventive visits are built into your Part B benefits, and we&apos;ll help you use them.</p>
+        <p className="lede">We accept Original Medicare, plus Medicare Advantage plans from Alignment, Anthem, Humana, SCAN, Select Health and UnitedHealthcare through the Intermountain Health network. Two preventive visits are built into your Part B benefits, and we&apos;ll help you use them.</p>
         <MedicareCards />
         <div className="ctas"><button className="btn btn-c" data-book="Medicare wellness visit">Request my Medicare wellness visit</button><Link className="btn btn-o" href="/medicare">Learn about Medicare visits</Link></div>
         <MedicareSource />
@@ -81,7 +81,7 @@ export function ProvidersGrid({ heading = true }: { heading?: boolean }) {
 export function InsuranceBand() {
   return (
     <section className="band ins" id="insurance" aria-labelledby="insh"><div className="wrap">
-      <InsuranceChecker plans={practice.insurance} aliases={practice.insuranceAliases as Record<string, string | null>} phone={practice.phone} />
+      <InsuranceChecker plans={practice.insurance} aliases={practice.insuranceAliases as Record<string, string | null>} phone={practice.phone} maText={practice.maText} maPcpNote={practice.maPcpNote} />
     </div></section>
   );
 }
