@@ -3,7 +3,7 @@ import { useEffect, useRef, useState } from 'react';
 import { nextClinicDays, type ReqOpts } from './events';
 
 type Prov = { key: string; name: string; minAge: number; adults: boolean };
-type Props = { visitTypes: { name: string; hint: string }[]; insurance: string[]; providers: Prov[]; phone: string; textPhone: string; textE164: string; phoneE164: string; frontOffice: string[]; bring: string; arrive: string };
+type Props = { visitTypes: { name: string; hint: string }[]; insuranceGroups: { title: string; plans: { label: string; name: string }[] }[]; providers: Prov[]; phone: string; textPhone: string; textE164: string; phoneE164: string; frontOffice: string[]; bring: string; arrive: string };
 type Done = { reference: string; message: string; demo: boolean };
 
 export default function RequestDialog(p: Props) {
@@ -74,7 +74,7 @@ export default function RequestDialog(p: Props) {
           <span className="flab">Have they been to the clinic before?</span>
           <div className="seg" role="group"><button type="button" aria-pressed={pt === 'new'} onClick={() => setPt('new')}>No, new patient</button><button type="button" aria-pressed={pt === 'returning'} onClick={() => setPt('returning')}>Yes, returning</button></div>
           <label className="flab" htmlFor="rIns">Insurance</label>
-          <select id="rIns" value={ins} onChange={(e) => setIns(e.target.value)}><option value="">Choose a plan</option>{[...p.insurance, 'Other / not listed', 'Self-pay ($100 per visit)'].map((i) => <option key={i}>{i}</option>)}</select>
+          <select id="rIns" value={ins} onChange={(e) => setIns(e.target.value)}><option value="">Choose a plan</option>{p.insuranceGroups.map((g) => <optgroup key={g.title} label={g.title}>{g.plans.map((x) => <option key={x.name} value={x.name}>{x.label}</option>)}{g.title === 'Other' && <option value="Other / not listed">My plan isn&apos;t listed</option>}</optgroup>)}</select>
           <label className="flab" htmlFor="rProv">Preferred provider</label>
           <select id="rProv" value={prov} onChange={(e) => setProv(e.target.value)}><option value="any">First available</option>{provOpts.map((x) => <option key={x.key} value={x.key}>{x.name}{x.key === 'jurani' ? ' (pediatrician, up to 18)' : x.minAge ? ` (adults and age ${x.minAge}+)` : ''}</option>)}</select>
           <div className="err">{err}</div>

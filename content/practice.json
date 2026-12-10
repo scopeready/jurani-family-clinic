@@ -121,30 +121,6 @@
       "npi": "1770203747"
     }
   ],
-  "insurance": [
-    "Aetna",
-    "Alignment Health Plan (Medicare Advantage)",
-    "Ambetter from SilverSummit",
-    "Anthem Blue Cross Blue Shield",
-    "Anthem Medicare Advantage",
-    "CareSource (Medicaid)",
-    "Cigna",
-    "Culinary Health Fund",
-    "GEHA",
-    "Humana Medicare Advantage",
-    "Medicaid",
-    "Medicare",
-    "Molina Healthcare (Medicaid)",
-    "PHCS",
-    "Prominence",
-    "SCAN Health Plan (Medicare Advantage)",
-    "Select Health Medicare",
-    "SilverSummit (Medicaid)",
-    "TrustMark",
-    "UFCW",
-    "UnitedHealthcare",
-    "UnitedHealthcare / AARP Medicare Advantage"
-  ],
   "insuranceAliases": {
     "healthspring": null,
     "health spring": null,
@@ -162,6 +138,11 @@
     "uhc medicare": "UnitedHealthcare / AARP Medicare Advantage",
     "united medicare": "UnitedHealthcare / AARP Medicare Advantage",
     "unitedhealthcare medicare": "UnitedHealthcare / AARP Medicare Advantage",
+    "anthem medicaid": "Anthem (Medicaid)",
+    "uhc medicaid": "UnitedHealthcare (Medicaid)",
+    "united medicaid": "UnitedHealthcare (Medicaid)",
+    "unitedhealthcare medicaid": "UnitedHealthcare (Medicaid)",
+    "community plan": "UnitedHealthcare (Medicaid)",
     "anthem medicare": "Anthem Medicare Advantage",
     "humana": "Humana Medicare Advantage",
     "scan": "SCAN Health Plan (Medicare Advantage)",
@@ -486,7 +467,7 @@
     },
     {
       "q": "Which insurance plans do you take?",
-      "a": "Commercial plans: Aetna, Ambetter from SilverSummit, Anthem Blue Cross Blue Shield, Cigna, Culinary Health Fund, GEHA, PHCS, Prominence, TrustMark, UFCW and UnitedHealthcare. Medicaid: straight Medicaid, Molina, Anthem, UnitedHealthcare, CareSource and SilverSummit. Medicare: Original Medicare, plus Medicare Advantage plans from Alignment, Anthem, Humana, SCAN, Select Health and UnitedHealthcare through the Intermountain Health network. Self-pay visits are $100."
+      "a": "Medicare: Original Medicare, plus Medicare Advantage plans from Alignment, Anthem, Humana, SCAN, Select Health and UnitedHealthcare through the Intermountain Health network. Obamacare (Affordable Care Act): Ambetter from SilverSummit. Union and employer plans: Aetna, Anthem Blue Cross Blue Shield, Cigna, Culinary Health Fund, GEHA, PHCS, Prominence, TrustMark, UFCW, UnitedHealthcare. Medicaid: straight Medicaid, Anthem, CareSource, Molina, SilverSummit and UnitedHealthcare. Self-pay visits are $100."
     },
     {
       "q": "Which Medicare Advantage plans do you accept?",
@@ -638,37 +619,152 @@
     "note": "The clinic does not use online self-scheduling. Patients send a request (form, chat or text) and the front office calls or texts back to confirm."
   },
   "story": "Jurani Clinic was started in the 1980s by Dr. Rosalita Jurani and her husband. Since 2016 it has been owned and run by the current team, with Dr. Jurani still caring for the clinic’s youngest patients.",
-  "medicareMA": [
-    "Alignment Health Plan",
-    "Anthem Blue Cross and Blue Shield",
-    "Humana",
-    "SCAN Health Plan",
-    "Select Health",
-    "UnitedHealthcare (including AARP plans)"
-  ],
-  "medicaidPlans": [
-    "Medicaid (straight)",
-    "Molina Healthcare",
-    "Anthem",
-    "UnitedHealthcare",
-    "CareSource",
-    "SilverSummit"
-  ],
   "bringSentence": "a valid photo ID, your insurance card and a list of your medications",
   "maNetwork": "Intermountain Health",
   "maText": "For Medicare Advantage, we accept plans from Alignment Health Plan, Anthem Blue Cross and Blue Shield, Humana, SCAN Health Plan, Select Health and UnitedHealthcare (including AARP plans) through the Intermountain Health network.",
   "maPcpNote": "With a Medicare Advantage HMO, choose Niberonofer Dayco, APRN, or Gerianne Ferrer, FNP-C, at Jurani Clinic as your primary care provider. Our front office can help you make the change.",
-  "commercialPlans": [
-    "Aetna",
-    "Ambetter from SilverSummit",
-    "Anthem Blue Cross Blue Shield",
-    "Cigna",
-    "Culinary Health Fund",
-    "GEHA",
-    "PHCS",
-    "Prominence",
-    "TrustMark",
-    "UFCW",
-    "UnitedHealthcare"
+  "insuranceGroups": [
+    {
+      "key": "medicare",
+      "title": "Medicare",
+      "blurb": "Original Medicare, plus Medicare Advantage plans through the Intermountain Health network.",
+      "plans": [
+        {
+          "label": "Original Medicare",
+          "name": "Medicare"
+        },
+        {
+          "label": "Alignment Health Plan",
+          "name": "Alignment Health Plan (Medicare Advantage)"
+        },
+        {
+          "label": "Anthem Medicare Advantage",
+          "name": "Anthem Medicare Advantage"
+        },
+        {
+          "label": "Humana Medicare Advantage",
+          "name": "Humana Medicare Advantage"
+        },
+        {
+          "label": "SCAN Health Plan",
+          "name": "SCAN Health Plan (Medicare Advantage)"
+        },
+        {
+          "label": "Select Health Medicare",
+          "name": "Select Health Medicare"
+        },
+        {
+          "label": "UnitedHealthcare / AARP Medicare Advantage",
+          "name": "UnitedHealthcare / AARP Medicare Advantage"
+        }
+      ],
+      "note": "With a Medicare Advantage HMO, choose Niberonofer Dayco, APRN, or Gerianne Ferrer, FNP-C, at Jurani Clinic as your primary care provider. Our front office can help you make the change. Have a different Medicare Advantage plan? Call us to check."
+    },
+    {
+      "key": "aca",
+      "title": "Affordable Care Act (Obamacare)",
+      "short": "Obamacare (ACA)",
+      "blurb": "Plans you buy on your own through Nevada Health Link.",
+      "plans": [
+        {
+          "label": "Ambetter from SilverSummit",
+          "name": "Ambetter from SilverSummit"
+        }
+      ],
+      "note": "Have a different Nevada Health Link plan? Call us to check."
+    },
+    {
+      "key": "employer",
+      "title": "Union and employer plans",
+      "short": "Union & employer",
+      "blurb": "Plans through your job, your union or a federal employee program.",
+      "plans": [
+        {
+          "label": "Aetna",
+          "name": "Aetna"
+        },
+        {
+          "label": "Anthem Blue Cross Blue Shield",
+          "name": "Anthem Blue Cross Blue Shield"
+        },
+        {
+          "label": "Cigna",
+          "name": "Cigna"
+        },
+        {
+          "label": "Culinary Health Fund",
+          "name": "Culinary Health Fund"
+        },
+        {
+          "label": "GEHA",
+          "name": "GEHA"
+        },
+        {
+          "label": "PHCS",
+          "name": "PHCS"
+        },
+        {
+          "label": "Prominence",
+          "name": "Prominence"
+        },
+        {
+          "label": "TrustMark",
+          "name": "TrustMark"
+        },
+        {
+          "label": "UFCW",
+          "name": "UFCW"
+        },
+        {
+          "label": "UnitedHealthcare",
+          "name": "UnitedHealthcare"
+        }
+      ],
+      "note": "Employer and union plans each have their own networks, so our front office confirms your exact plan before your visit."
+    },
+    {
+      "key": "medicaid",
+      "title": "Medicaid",
+      "blurb": "Nevada Medicaid and Medicaid managed care plans.",
+      "plans": [
+        {
+          "label": "Nevada Medicaid (straight Medicaid)",
+          "name": "Medicaid"
+        },
+        {
+          "label": "Anthem",
+          "name": "Anthem (Medicaid)"
+        },
+        {
+          "label": "CareSource",
+          "name": "CareSource (Medicaid)"
+        },
+        {
+          "label": "Molina Healthcare",
+          "name": "Molina Healthcare (Medicaid)"
+        },
+        {
+          "label": "SilverSummit",
+          "name": "SilverSummit (Medicaid)"
+        },
+        {
+          "label": "UnitedHealthcare",
+          "name": "UnitedHealthcare (Medicaid)"
+        }
+      ],
+      "note": "Bring your Medicaid card and your plan card to your visit."
+    },
+    {
+      "key": "other",
+      "title": "Other",
+      "blurb": "No insurance, or choosing not to use it.",
+      "plans": [
+        {
+          "label": "Self-pay: $100 per visit",
+          "name": "Self-pay ($100 per visit)"
+        }
+      ],
+      "note": "Self-pay visits are $100 for new and established patients."
+    }
   ]
 }

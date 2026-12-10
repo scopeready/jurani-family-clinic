@@ -89,8 +89,11 @@ export function HeroVideo() {
   return null;
 }
 
-export function InsuranceChecker({ plans, aliases, phone, maText, maPcpNote }: { plans: string[]; aliases: Record<string, string | null>; phone: string; maText: string; maPcpNote: string }) {
+type Group = { key: string; title: string; short?: string; blurb: string; plans: { label: string; name: string }[] };
+
+export function InsuranceChecker({ groups, plans, aliases, phone, maText, maPcpNote }: { groups: Group[]; plans: string[]; aliases: Record<string, string | null>; phone: string; maText: string; maPcpNote: string }) {
   const [q, setQ] = useState('');
+  const [tab, setTab] = useState(groups[0]?.key);
   const [res, setRes] = useState<{ ok: boolean; text: string; adv: boolean } | null>(null);
   const check = (v: string) => {
     const s = v.toLowerCase().trim(); if (!s) return setRes(null);
@@ -100,12 +103,20 @@ export function InsuranceChecker({ plans, aliases, phone, maText, maPcpNote }: {
     const adv = /advantage|ppo|hmo|dual|d-snp|scan|humana|wellcare|devoted|champion|alignment|select health|selecthealth|aarp|healthspring|health spring|cigna medicare|intermountain|medicare /i.test(v) || /advantage|^select health/i.test(m || '');
     setRes(m ? { ok: true, text: m, adv } : { ok: false, text: v, adv });
   };
+  const g = groups.find((x) => x.key === tab) || groups[0];
+  const pick = (name: string, label: string) => { setQ(label); check(name); };
   return (
     <div className="insg">
       <div>
         <div className="kick">Insurance</div><h2 id="insh">Check your insurance in seconds</h2>
-        <p className="lede">We accept Medicare, Medicaid and most major plans. Type your plan name to check, or tap one below. No insurance? Self-pay visits are $100.</p>
-        <div className="chips">{plans.map((p) => <button key={p} className="chip" type="button" onClick={() => { setQ(p); check(p); }}>{p}</button>)}</div>
+        <p className="lede">We accept Medicare, Medicaid and most major plans. Pick your type of coverage, then tap your plan or type its name.</p>
+        <div className="itabs" role="tablist" aria-label="Type of coverage">
+          {groups.map((x) => <button key={x.key} type="button" role="tab" id={`itab-${x.key}`} aria-selected={x.key === g.key} aria-controls="ipanel" onClick={() => setTab(x.key)}>{x.short || x.title}</button>)}
+        </div>
+        <div className="ipanel" id="ipanel" role="tabpanel" aria-labelledby={`itab-${g.key}`}>
+          <p className="iblurb"><b>{g.title}.</b> {g.blurb}</p>
+          <div className="chips">{g.plans.map((x) => <button key={x.name} className="chip" type="button" onClick={() => pick(x.name, x.label)}>{x.label}</button>)}</div>
+        </div>
       </div>
       <div className="checker">
         <label htmlFor="insIn">Your insurance plan</label>
@@ -113,9 +124,10 @@ export function InsuranceChecker({ plans, aliases, phone, maText, maPcpNote }: {
           <input id="insIn" list="insList" placeholder="e.g. Aetna, Medicare, UnitedHealthcare" autoComplete="off" value={q} onChange={(e) => setQ(e.target.value)} onKeyDown={(e) => { if (e.key === 'Enter') { e.preventDefault(); check(q); } }} />
           <button className="btn btn-t" type="button" onClick={() => check(q)}>Check</button>
         </div>
-        <datalist id="insList">{plans.map((p) => <option key={p} value={p} />)}</datalist>
+        <datalist id="insList">{groups.flatMap((x) => x.plans).map((x) => <option key={x.name} value={x.label} />)}</datalist>
         <div className={`res${res ? (res.ok ? ' ok' : ' no') : ''}`} role="status" aria-live="polite">
-          {res && res.ok && <><b>Yes, we accept {res.text}.</b> {res.adv ? `${maPcpNote} ` : 'Our front office confirms your exact plan when they call. '}<button className="lnk" type="button" onClick={() => openRequest({})}>Request a visit →</button></>}
+          {res && res.ok && res.text.startsWith('Self-pay') && <><b>Self-pay visits are $100</b> for new and established patients. You can ask us for a Good Faith Estimate. <button className="lnk" type="button" onClick={() => openRequest({})}>Request a visit →</button></>}
+          {res && res.ok && !res.text.startsWith('Self-pay') && <><b>Yes, we accept {res.text}.</b> {res.adv ? `${maPcpNote} ` : 'Our front office confirms your exact plan when they call. '}<button className="lnk" type="button" onClick={() => openRequest({})}>Request a visit →</button></>}
           {res && !res.ok && <><b>&quot;{res.text}&quot; isn&apos;t on our list.</b> {res.adv ? `${maText} ` : ''}Please call {phone}; self-pay visits are $100, and we can help you find an option.</>}
         </div>
         <p className="src">Medicare: we accept Original Medicare. {maText} Employer plans each have their own networks, so we confirm your exact plan before your visit.</p>

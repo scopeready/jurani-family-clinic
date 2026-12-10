@@ -1,6 +1,6 @@
 import Image from 'next/image';
 import Link from 'next/link';
-import { practice, providers, services, DAY_NAMES, hoursForDay } from '@/lib/practice';
+import { practice, providers, services, DAY_NAMES, hoursForDay, insuranceGroups } from '@/lib/practice';
 import { IMG } from '@/lib/images';
 import { Star, Bubble, Clock, Family, ShieldCheck, ServiceIcon } from '@/components/Icons';
 import { InsuranceChecker, TodayRow } from '@/components/client/SmallBits';
@@ -81,7 +81,7 @@ export function ProvidersGrid({ heading = true }: { heading?: boolean }) {
 export function InsuranceBand() {
   return (
     <section className="band ins" id="insurance" aria-labelledby="insh"><div className="wrap">
-      <InsuranceChecker plans={practice.insurance} aliases={practice.insuranceAliases as Record<string, string | null>} phone={practice.phone} maText={practice.maText} maPcpNote={practice.maPcpNote} />
+      <InsuranceChecker groups={insuranceGroups} plans={practice.insurance} aliases={practice.insuranceAliases as Record<string, string | null>} phone={practice.phone} maText={practice.maText} maPcpNote={practice.maPcpNote} />
     </div></section>
   );
 }

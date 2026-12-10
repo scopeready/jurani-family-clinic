@@ -4,7 +4,11 @@ export type Faq = { q: string; a: string };
 export type Provider = (typeof data.providers)[number] & { lead?: boolean; alumniOf?: string; memberOf?: string[] };
 export type Service = (typeof data.services)[number] & { image?: string; imageAlt?: string; icon?: string };
 
-export const practice = data;
+export type PlanGroup = { key: string; title: string; short?: string; blurb: string; note: string; plans: { label: string; name: string }[] };
+export const insuranceGroups = data.insuranceGroups as PlanGroup[];
+/** Every accepted plan's full name, for matching and the request form. */
+const allPlans = insuranceGroups.flatMap((g) => g.plans.map((x) => x.name));
+export const practice = { ...data, insurance: allPlans };
 export const providers = data.providers as Provider[];
 export const services = data.services as Service[];
 export const PROVIDER_KEYS = providers.map((p) => p.key);
@@ -32,8 +36,8 @@ export function hoursForDay(day: number) {
 export function matchInsurance(q: string): string | null | undefined {
   const s = (q || '').toLowerCase().trim();
   if (!s) return undefined;
-  const exact = data.insurance.find((i) => i.toLowerCase() === s);
+  const exact = allPlans.find((i) => i.toLowerCase() === s);
   if (exact) return exact;
   for (const [k, v] of Object.entries(data.insuranceAliases)) if (s.includes(k)) return v as string | null;
-  return data.insurance.find((i) => i.toLowerCase().includes(s) || s.includes(i.toLowerCase().split(' ')[0])) || null;
+  return allPlans.find((i) => i.toLowerCase().includes(s) || s.includes(i.toLowerCase().split(' ')[0])) || null;
 }
