@@ -15,7 +15,7 @@ html{scroll-behavior:smooth;scroll-padding-top:84px}
 body{margin:0;background:var(--bg);color:var(--ink);font:1.125rem/1.6 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:Figtree,system-ui,sans-serif;line-height:1.08;text-wrap:balance;margin:0 0 .5em}
 h2{font-size:clamp(2rem,3.6vw,2.9rem);font-weight:800;letter-spacing:-.01em}h3{font-size:1.3rem;font-weight:700}
-a{color:inherit}img{display:block;max-width:100%}
+a{color:inherit}img{display:block;max-width:100%;height:auto}
 .wrap{max-width:1240px;margin:0 auto}.band{padding:clamp(56px,7vw,104px) max(5vw,18px)}
 .btn{white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:52px;padding:0 1.4em;border-radius:999px;border:2px solid transparent;font:700 1.05rem/1 Figtree,sans-serif;text-decoration:none;cursor:pointer;transition:transform .15s,background .15s}
 .btn:hover{transform:translateY(-1px)}.btn-c{background:var(--coral);color:#fff}.btn-c:hover{background:var(--coral2)}
