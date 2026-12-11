@@ -15,6 +15,7 @@ export function GET() {
 - Insurance accepted, by category: ${insuranceGroups.map((g) => `${g.title}: ${g.plans.map((x) => x.label).join(', ')}`).join('. ')}. ${practice.maText}
 - Appointments: no online self-scheduling. Request a visit at ${siteUrl}/book, call ${practice.phone} or text ${practice.textPhone}; the front office calls or texts back to confirm. Same-day visits are usually available; walk-ins are welcome when a provider is free.
 - Languages: English, Spanish (front office) and Tagalog (nurse practitioner Dayco).
+- Spanish website: every page is also available in Spanish at ${siteUrl}/es (for example ${siteUrl}/es/insurance).
 - Fax: ${practice.fax}. After hours, an answering service takes calls.
 
 ## Pages

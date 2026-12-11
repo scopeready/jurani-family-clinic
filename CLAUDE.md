@@ -12,7 +12,14 @@
 - Phones: main (702) 258-4900, text (702) 506-4750, fax (702) 534-4610. The old (775) 363-0695 number was a PatientPop tracking line; don't use it. Use only the numbers the clinic gave on its questionnaire, even where other directories differ.
 - Abhinav Sinha, MD no longer works at the clinic (still listed in Intermountain's directory). Never add him.
 
-## Layout
+## English and Spanish
+- Every page lives in `app/[lang]/`. `proxy.ts` serves English at the root (rewrites `/x` to `/en/x`) and Spanish at `/es/x`; `/en/...` URLs redirect to the clean English URL.
+- English facts stay in `content/practice.json`. Spanish wording for that content is in `content/practice.es.json` (keyed by service slug, provider key, visit-type name and insurance-group key); `content(lang)` in lib/practice.ts merges them. When you add or change content in English, update the Spanish file too.
+- UI strings sit next to each other in the components: `L(lang, 'English', 'Español')`. Use formal "usted" in Spanish.
+- Spanish Medicare terms follow es.Medicare.gov: "Medicare Original", consulta preventiva "Bienvenido a Medicare", visita anual de "Bienestar", "acepta la asignación". No Surprises Act terms follow CMS.gov: "estimado de buena fe", "ley Sin Sorpresas".
+- Requests sent from the Spanish site get the GHL tag `prefers-spanish` and a "Preferred language: Spanish" line in the note.
+- Dayco's bio: never "Dr." or "MD" with his name. It may say he earned his medical degree and practiced as a physician and surgeon in the Philippines (license still active there), and must say he is licensed in Nevada as an APRN (NRS 629.076).
+
 - `app/` pages and API routes (`/api/request`, `/api/chat`), `robots.ts`, `sitemap.ts`, `llms.txt`.
 - `components/` server components; `components/client/` interactive pieces (RequestDialog, ChatWidget, SmallBits, SiteBehaviors).
 - `lib/` practice helpers, JSON-LD schema, GHL client, request handler, assistant brief and tools.

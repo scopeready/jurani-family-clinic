@@ -12,7 +12,7 @@ export async function POST(req: NextRequest) {
     provider: typeof b.provider === 'string' ? b.provider : undefined, insurance: typeof b.insurance === 'string' ? b.insurance : undefined,
     days: Array.isArray(b.days) ? b.days.map(String) : [], time: ['morning', 'afternoon'].includes(b.time) ? b.time : 'any', asap: b.asap === true,
     name: String(b.name || ''), phone: String(b.phone || ''), email: b.email ? String(b.email) : undefined,
-    contactBy: b.contactBy === 'text' ? 'text' : 'call', smsConsent: b.smsConsent === true,
+    contactBy: b.contactBy === 'text' ? 'text' : 'call', smsConsent: b.smsConsent === true, lang: b.lang === 'es' ? 'es' : 'en',
   });
   return NextResponse.json(r, { status: r.ok ? 200 : 422, headers: { 'Cache-Control': 'no-store' } });
 }

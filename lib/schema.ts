@@ -1,4 +1,5 @@
 import { practice, providers, siteUrl, type Faq } from '@/lib/practice';
+import { type Lang, href } from '@/lib/i18n';
 
 const DAY = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
 export const clinicId = `${siteUrl}/#clinic`;
@@ -31,8 +32,9 @@ export function personSchema(p: (typeof providers)[number]) {
   };
 }
 export const faqSchema = (faqs: Faq[]) => ({ '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
-export const breadcrumbs = (items: [string, string][]) => ({
-  '@type': 'BreadcrumbList', itemListElement: [['Home', '/'] as [string, string], ...items].map(([name, path], i) => ({ '@type': 'ListItem', position: i + 1, name, item: `${siteUrl}${path}` })),
+/** items are [label, language-neutral path]; Spanish crumbs point at /es URLs. */
+export const breadcrumbs = (items: [string, string][], lang: Lang = 'en') => ({
+  '@type': 'BreadcrumbList', itemListElement: [[lang === 'es' ? 'Inicio' : 'Home', '/'] as [string, string], ...items].map(([name, path], i) => ({ '@type': 'ListItem', position: i + 1, name, item: `${siteUrl}${href(lang, path)}` })),
 });
 export const websiteSchema = () => ({ '@type': 'WebSite', '@id': `${siteUrl}/#site`, url: `${siteUrl}/`, name: practice.name, publisher: { '@id': clinicId } });
 export const graph = (...nodes: object[]) => ({ '@context': 'https://schema.org', '@graph': nodes });

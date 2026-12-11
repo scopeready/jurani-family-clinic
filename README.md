@@ -9,6 +9,9 @@ Deploys to Vercel from the `main` branch. Production domain: juranifamilyclinic.
 - Chat assistant with voice (read-aloud and speak-to-type). Uses the Anthropic API when `ANTHROPIC_API_KEY` is set; otherwise a built-in guided assistant.
 - No tracking pixels. No symptoms or medical details are collected on the site.
 
+## Languages
+English at the site root, Spanish under `/es` (every page). Spanish text for clinic content is in `content/practice.es.json`; see CLAUDE.md.
+
 ## Edit content
 All clinic facts live in **`content/practice.json`** (phones, hours, providers, services, insurance, FAQs, redirects). Change it there and every page, the schema, the assistant and `llms.txt` update together. To reuse this site for another practice, replace that file and the photos in `public/img/`.
 

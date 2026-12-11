@@ -1,0 +1,411 @@
+{
+  "tagline": "Medicina familiar · Las Vegas",
+  "description": "Clínica de medicina familiar en Las Vegas que cuida a niños, adultos y personas mayores desde los años ochenta. Atención pediátrica con la Dra. Rosalita Jurani, MD, además de enfermeros practicantes de familia. Aceptamos Medicare, Medicaid y la mayoría de los seguros principales.",
+  "yearsLabel": "Desde los años 80",
+  "story": "Jurani Clinic fue fundada en los años ochenta por la Dra. Rosalita Jurani y su esposo. Desde 2016, la clínica es propiedad del equipo actual, que la administra, y la Dra. Jurani sigue cuidando a los pacientes más pequeños.",
+  "afterHours": "Fuera de horario, nuestro servicio de contestación atiende su llamada.",
+  "arrive": "entre 15 y 30 minutos antes",
+  "bring": [
+    "Una identificación con foto vigente",
+    "Su tarjeta del seguro",
+    "Una lista de sus medicamentos"
+  ],
+  "bringSentence": "una identificación con foto vigente, su tarjeta del seguro y una lista de sus medicamentos",
+  "maText": "Para Medicare Advantage, aceptamos planes de Alignment Health Plan, Anthem Blue Cross and Blue Shield, Humana, SCAN Health Plan, Select Health y UnitedHealthcare (incluidos los planes AARP) a través de la red de Intermountain Health.",
+  "maPcpNote": "Si tiene un plan Medicare Advantage HMO, elija a Niberonofer Dayco, APRN, o a Gerianne Ferrer, FNP-C, de Jurani Clinic como su proveedor de atención primaria. Nuestra recepción le puede ayudar a hacer el cambio.",
+  "selfPay": {
+    "text": "Las consultas con pago propio cuestan $100 para pacientes nuevos y establecidos."
+  },
+  "rating": {
+    "source": "testimonios del sitio web actual de la clínica"
+  },
+  "visitTypes": {
+    "Sick visit": {
+      "label": "Consulta por enfermedad",
+      "hint": "Resfriados, gripe, infecciones, síntomas nuevos"
+    },
+    "Annual physical": {
+      "label": "Examen físico anual",
+      "hint": "Examen completo de cada año"
+    },
+    "Medicare wellness visit": {
+      "label": "Visita de Bienestar de Medicare",
+      "hint": "Plan de prevención de $0 con Medicare*"
+    },
+    "Well-child exam": {
+      "label": "Chequeo del niño sano",
+      "hint": "Chequeos desde recién nacidos hasta los 18 años"
+    },
+    "Vaccines": {
+      "label": "Vacunas",
+      "hint": "Gripe, Tdap y vacunas infantiles"
+    },
+    "Follow-up visit": {
+      "label": "Consulta de seguimiento",
+      "hint": "Enfermedades crónicas, resultados de pruebas"
+    },
+    "Virtual visit": {
+      "label": "Consulta virtual",
+      "hint": "Por video o por teléfono"
+    },
+    "Medical weight loss": {
+      "label": "Pérdida de peso médica",
+      "hint": "Consulta guiada por su proveedor"
+    },
+    "Women's health screening": {
+      "label": "Exámenes de salud de la mujer",
+      "hint": "Incluye el Papanicolaou"
+    },
+    "Allergy evaluation": {
+      "label": "Evaluación de alergias",
+      "hint": "Alergias de temporada y otras"
+    },
+    "Something else": {
+      "label": "Otro motivo",
+      "hint": "Nos lo cuenta cuando le llamemos"
+    }
+  },
+  "services": {
+    "primary-care": {
+      "name": "Atención primaria",
+      "title": "Médico de atención primaria en Las Vegas",
+      "imageAlt": "Profesional de la salud tomando la presión arterial a un señor mayor sonriente",
+      "short": "Consultas por enfermedad, seguimiento y atención continua para la presión alta, la diabetes y el colesterol.",
+      "summary": "Jurani Clinic ofrece atención primaria en Las Vegas para adultos, personas mayores y niños: consultas por enfermedad, seguimiento y atención continua para la presión alta, la diabetes y el colesterol alto, con extracción de sangre y electrocardiogramas (EKG) en la clínica. Por lo general podemos atenderle el mismo día, y recibimos pacientes sin cita cuando hay un proveedor disponible.",
+      "expect": [
+        "Revisamos su historial de salud, sus medicamentos y sus inquietudes.",
+        "Su proveedor le examina y le explica lo que encuentra en palabras sencillas.",
+        "Juntos acuerdan un plan, con los análisis, referidos o consultas de seguimiento que hagan falta."
+      ],
+      "whoFor": "Cualquier persona que quiera un solo equipo de confianza para sus necesidades de salud diarias y sus enfermedades crónicas, desde adultos jóvenes hasta personas mayores.",
+      "faqs": [
+        {
+          "q": "¿Me pueden atender el mismo día?",
+          "a": "Por lo general, sí. Normalmente podemos atender a los pacientes el mismo día, y recibimos pacientes sin cita cuando hay un proveedor disponible. Llamar primero es la mejor manera de que le atiendan pronto."
+        },
+        {
+          "q": "¿Hacen análisis de laboratorio y electrocardiogramas en la clínica?",
+          "a": "Sí. Hacemos extracción de sangre y electrocardiogramas (EKG) en la clínica."
+        }
+      ]
+    },
+    "well-child-exams": {
+      "name": "Chequeos del niño sano",
+      "title": "Chequeos del niño sano en Las Vegas",
+      "imageAlt": "Niña pequeña riéndose en el regazo de su mamá durante una revisión de oídos",
+      "short": "Chequeos para recién nacidos, niños y adolescentes con nuestra pediatra, la Dra. Jurani, con las vacunas al día.",
+      "summary": "Jurani Clinic ofrece chequeos del niño sano en Las Vegas para recién nacidos, niños y adolescentes hasta los 18 años con nuestra pediatra, la Dra. Rosalita Jurani, quien tiene más de cuatro décadas de experiencia cuidando a niños. Revisamos el crecimiento y el desarrollo, y mantenemos las vacunas al día. Llame o envíe una solicitud para programar.",
+      "expect": [
+        "Medimos la estatura y el peso, y revisamos las etapas del desarrollo.",
+        "El proveedor de su hijo hace un examen completo y responde sus preguntas.",
+        "Revisamos qué vacunas le tocan y hablamos de cualquier inquietud."
+      ],
+      "whoFor": "Padres de bebés, niños y adolescentes que quieren un equipo médico que conozca a toda la familia.",
+      "faqs": [
+        {
+          "q": "¿Atienden a recién nacidos y bebés?",
+          "a": "Sí. La Dra. Jurani, nuestra pediatra, atiende a recién nacidos, niños y adolescentes hasta los 18 años. Nuestros enfermeros practicantes también atienden a niños mayores: Dayco desde los 5 años y Ferrer desde los 12 años."
+        },
+        {
+          "q": "¿Participan en el programa Vacunas para Niños (VFC)?",
+          "a": "Sí. Pregúntenos si su hijo califica para el programa VFC cuando llame o envíe una solicitud."
+        }
+      ]
+    },
+    "vaccines": {
+      "name": "Vacunas",
+      "title": "Vacunas para adultos y niños en Las Vegas",
+      "imageAlt": "Paciente sonriendo mientras le ponen una curita después de una vacuna",
+      "short": "Vacunas contra la gripe, Tdap y las vacunas infantiles recomendadas. Participamos en el programa Vacunas para Niños (VFC).",
+      "summary": "Jurani Clinic ofrece vacunas contra la gripe, Tdap y las vacunas infantiles recomendadas en Las Vegas, y participa en el programa Vacunas para Niños (VFC). Por ahora no ofrecemos vacunas contra el COVID-19, el herpes zóster (culebrilla) ni la neumonía. Llame o envíe una solicitud para programar.",
+      "expect": [
+        "Revisamos su historial de vacunas y lo que se recomienda para su edad y su salud.",
+        "Le ponemos la vacuna en una consulta rápida.",
+        "Actualizamos su registro y le decimos cuándo le toca la siguiente."
+      ],
+      "whoFor": "Niños que necesitan sus vacunas a tiempo y adultos que quieren mantenerse al día con las vacunas recomendadas.",
+      "faqs": [
+        {
+          "q": "¿Qué vacunas ofrecen?",
+          "a": "Vacunas contra la gripe, Tdap y las vacunas infantiles recomendadas. Participamos en el programa Vacunas para Niños (VFC). Por ahora no ofrecemos vacunas contra el COVID-19, el herpes zóster (culebrilla) ni la neumonía."
+        },
+        {
+          "q": "¿Mi hijo puede recibir vacunas en el chequeo del niño sano?",
+          "a": "Por lo general, sí. Díganos cuando solicite la cita para tenerlas listas."
+        }
+      ]
+    },
+    "medical-weight-loss": {
+      "name": "Pérdida de peso médica",
+      "title": "Pérdida de peso médica en Las Vegas",
+      "imageAlt": "Hombre revisando un plan de bienestar en una tableta con su proveedor",
+      "short": "Un plan guiado por su proveedor, hecho a la medida de su salud y sus metas. Las opciones de receta dependen de su seguro.",
+      "summary": "Jurani Clinic ofrece pérdida de peso médica en Las Vegas: un plan guiado por su proveedor y hecho a la medida de su salud, sus metas y lo que es realista para su vida. Que su plan incluya o no una receta depende de su salud y de la cobertura de su seguro. El primer paso es una consulta.",
+      "expect": [
+        "Revisamos su historial de salud, sus medicamentos actuales y sus metas.",
+        "Su proveedor le recomienda un plan que se adapte a su salud y su estilo de vida.",
+        "Las consultas de seguimiento miden su progreso y ajustan el plan."
+      ],
+      "whoFor": "Adultos que quieren orientación médica y apoyo constante para llegar a un peso más saludable.",
+      "faqs": [
+        {
+          "q": "¿El seguro cubre la pérdida de peso médica?",
+          "a": "Depende de su plan. Que su plan incluya una receta también depende de la cobertura de su seguro. Llámenos y le ayudamos a verificarlo."
+        }
+      ]
+    },
+    "virtual-visits": {
+      "name": "Consultas virtuales",
+      "title": "Consultas médicas virtuales en Las Vegas",
+      "short": "Vea a su proveedor por video con eClinicalWorks, o por teléfono, sin salir de casa.",
+      "summary": "Jurani Clinic ofrece consultas virtuales por video con eClinicalWorks, o por teléfono, para pacientes en Nevada. Funcionan bien para seguimientos, preguntas sobre medicamentos y muchas molestias menores. Llame o envíe una solicitud y lo organizamos.",
+      "expect": [
+        "Envíe una solicitud o llame, y díganos que quiere una consulta virtual.",
+        "Confirmamos la hora y le explicamos cómo conectarse por video o por teléfono.",
+        "Su proveedor le atiende y, si hace falta, programa un seguimiento o una consulta en la clínica."
+      ],
+      "whoFor": "Pacientes que quieren un seguimiento rápido o que no pueden venir fácilmente a la clínica.",
+      "faqs": [
+        {
+          "q": "¿Cómo funcionan las consultas virtuales?",
+          "a": "Usamos eClinicalWorks para las consultas por video, o podemos hacer la consulta por teléfono. Nuestra recepción le explica cómo conectarse cuando confirmemos la hora."
+        }
+      ]
+    },
+    "preventive-care": {
+      "name": "Atención preventiva",
+      "title": "Atención preventiva en Las Vegas",
+      "short": "Exámenes de detección y chequeos que encuentran los problemas a tiempo, incluida la visita anual de Bienestar de Medicare.",
+      "summary": "Jurani Clinic ofrece atención preventiva en Las Vegas, con exámenes de detección, evaluación de riesgos y la visita anual de Bienestar de Medicare, para encontrar los problemas a tiempo, cuando son más fáciles de tratar. Llame o envíe una solicitud para programar.",
+      "expect": [
+        "Revisamos su historial y qué exámenes de detección le tocan.",
+        "Recibe un plan de prevención personalizado.",
+        "Programamos las pruebas o consultas de seguimiento que necesite."
+      ],
+      "whoFor": "Adultos y personas mayores que quieren adelantarse a su salud, incluidas las personas con Medicare.",
+      "faqs": [
+        {
+          "q": "¿La visita anual de Bienestar de Medicare es lo mismo que un examen físico?",
+          "a": "No. Es una conversación para crear su plan de prevención. Medicare la cubre una vez cada 12 meses, y usted no paga nada si su proveedor acepta la asignación. Medicare Original no cubre los exámenes físicos de rutina. (Fuente: Medicare.gov)"
+        }
+      ]
+    },
+    "physicals": {
+      "name": "Exámenes físicos completos",
+      "title": "Exámenes físicos anuales en Las Vegas",
+      "short": "Un examen completo cada año, con revisión de sus análisis y un plan fácil de entender.",
+      "summary": "Jurani Clinic ofrece exámenes físicos anuales completos en Las Vegas: un examen de pies a cabeza, la revisión de sus análisis y un plan claro para el año. Llame o envíe una solicitud para programar.",
+      "expect": [
+        "Revisamos su historial, sus medicamentos y sus inquietudes.",
+        "Su proveedor le hace un examen completo; la extracción de sangre y el electrocardiograma se pueden hacer en la clínica.",
+        "Repasamos los resultados y los siguientes pasos en palabras sencillas."
+      ],
+      "whoFor": "Adultos que quieren revisar su salud general cada año.",
+      "faqs": [
+        {
+          "q": "¿Medicare cubre un examen físico anual?",
+          "a": "Medicare Original no cubre los exámenes físicos de rutina, pero cubre una visita anual de Bienestar una vez cada 12 meses. Los planes Medicare Advantage pueden incluir más. (Fuente: Medicare.gov)"
+        }
+      ]
+    },
+    "womens-health-screenings": {
+      "name": "Exámenes de salud de la mujer",
+      "title": "Exámenes de salud de la mujer en Las Vegas",
+      "short": "Exámenes de rutina para mujeres, incluido el Papanicolaou, con proveedores que se toman el tiempo de escuchar.",
+      "summary": "Jurani Clinic ofrece exámenes de rutina de salud de la mujer en Las Vegas, incluido el Papanicolaou, en un ambiente privado y respetuoso. Llame o envíe una solicitud para programar.",
+      "expect": [
+        "Revisamos su historial y qué exámenes le tocan.",
+        "Su proveedor hace el examen en un ambiente privado y respetuoso.",
+        "Le explicamos los resultados y le damos un referido si hace falta."
+      ],
+      "whoFor": "Mujeres que quieren sus exámenes de rutina con un equipo médico de confianza.",
+      "faqs": [
+        {
+          "q": "¿Hacen la prueba de Papanicolaou?",
+          "a": "Sí. Hacemos la prueba de Papanicolaou en la clínica."
+        }
+      ]
+    },
+    "allergy-evaluation": {
+      "name": "Evaluación de alergias",
+      "title": "Evaluación de alergias en Las Vegas",
+      "short": "Averigüe qué causa los estornudos, la comezón o los síntomas de temporada, y reciba un plan para sentirse mejor. Solo evaluación; no ponemos vacunas para alergias.",
+      "summary": "Jurani Clinic ofrece evaluaciones de alergias en Las Vegas para averiguar qué causa los estornudos, la comezón o los síntomas de temporada, y crear un plan para que se sienta mejor. Solo hacemos la evaluación; no ponemos vacunas para alergias. Llame o envíe una solicitud para programar.",
+      "expect": [
+        "Hablamos de sus síntomas y de cuándo aparecen.",
+        "Su proveedor le examina y le recomienda los siguientes pasos.",
+        "Sale con un plan y sabe cuándo volver."
+      ],
+      "whoFor": "Niños y adultos con síntomas de alergia de temporada o de todo el año.",
+      "faqs": [
+        {
+          "q": "¿Ponen vacunas para las alergias?",
+          "a": "No. Hacemos la evaluación de alergias y le damos un plan de tratamiento, y podemos darle un referido si necesita vacunas para alergias."
+        }
+      ]
+    },
+    "labs-and-ekg": {
+      "name": "Análisis de sangre y electrocardiograma",
+      "title": "Análisis de sangre y electrocardiograma en Las Vegas",
+      "short": "Extracción de sangre y electrocardiogramas (EKG) en nuestra clínica, sin tener que ir a otro lugar.",
+      "summary": "Jurani Clinic hace extracción de sangre y electrocardiogramas (EKG) en su clínica de Las Vegas, así que la mayoría de los pacientes no necesita ir a un laboratorio aparte. Cuando llegan sus resultados, le llamamos para programar una consulta de seguimiento.",
+      "expect": [
+        "Su proveedor ordena las pruebas que necesita.",
+        "Le sacamos sangre o le hacemos el electrocardiograma en la clínica.",
+        "Cuando llegan los resultados, le llamamos para programar una consulta de seguimiento."
+      ],
+      "whoFor": "Pacientes que necesitan análisis de rutina o revisar el ritmo del corazón como parte de su atención.",
+      "faqs": [
+        {
+          "q": "¿Cómo recibo los resultados de mis pruebas?",
+          "a": "Cuando recibimos sus resultados, le llamamos para programar una consulta de seguimiento y revisarlos juntos."
+        }
+      ]
+    }
+  },
+  "providers": {
+    "jurani": {
+      "role": "Pediatra",
+      "jobTitle": "Pediatra",
+      "short": "Dra. Jurani",
+      "ages": "Niños y adolescentes, desde recién nacidos hasta los 18 años",
+      "facts": [
+        "Pediatría y medicina del adolescente",
+        "Atiende a recién nacidos, niños y adolescentes hasta los 18 años",
+        "Más de cuatro décadas cuidando a niños",
+        "Doctora en Medicina, Cebu Institute of Medicine",
+        "Residencia en pediatría, Brooklyn Methodist Hospital (Nueva York)",
+        "Miembro de la Pediatric Society of Las Vegas y de la Philippine Medical Association of Nevada"
+      ],
+      "bio": "La Dra. Rosalita Jurani es la pediatra de Jurani Clinic, la clínica que fundó en Las Vegas en los años ochenta. Atiende a recién nacidos, niños y adolescentes hasta los 18 años y tiene más de cuatro décadas de experiencia cuidando a niños. Después de obtener su título de medicina en el Cebu Institute of Medicine, se formó en Nueva York, con un internado en el Kenmore Mercy Hospital y una residencia en pediatría en el Brooklyn Methodist Hospital. Es miembro de la Pediatric Society of Las Vegas y de la Philippine Medical Association of Nevada."
+    },
+    "dayco": {
+      "role": "Enfermero practicante de familia",
+      "jobTitle": "Enfermero practicante de familia",
+      "ages": "Adultos y niños desde los 5 años",
+      "facts": [
+        "Con licencia en Nevada como enfermero de práctica avanzada (APRN)",
+        "Se graduó de medicina y ejerció como médico y cirujano en Filipinas (su licencia médica filipina sigue activa)",
+        "Atiende a adultos y a niños desde los 5 años",
+        "Habla inglés y tagalo"
+      ],
+      "bio": "Niberonofer Dayco, APRN, es enfermero practicante de familia en Jurani Clinic y atiende a adultos y a niños desde los 5 años. Antes de mudarse a Estados Unidos, se graduó de medicina y ejerció como médico y cirujano en Filipinas, donde todavía tiene una licencia médica activa. En Nevada, tiene licencia como enfermero de práctica avanzada (APRN) y atiende a pacientes como enfermero practicante de familia. Habla inglés y tagalo."
+    },
+    "ferrer": {
+      "role": "Enfermera practicante de familia",
+      "jobTitle": "Enfermera practicante de familia",
+      "ages": "Adultos y adolescentes desde los 12 años",
+      "facts": [
+        "Enfermera practicante de familia certificada (FNP-C)",
+        "Maestría en Ciencias de Enfermería",
+        "Atiende a adultos y a adolescentes desde los 12 años"
+      ],
+      "bio": "Gerianne Ferrer, MSN, FNP-C, APRN, es enfermera practicante de familia certificada en Jurani Clinic y atiende a adultos y a adolescentes desde los 12 años. Sus pacientes dicen con frecuencia que se toma el tiempo de escuchar."
+    }
+  },
+  "faqs": [
+    {
+      "q": "¿Aceptan pacientes nuevos?",
+      "a": "Sí. Recibimos pacientes nuevos de todas las edades, desde recién nacidos hasta personas mayores. Llame al (702) 258-4900, envíe un mensaje de texto al (702) 506-4750 o envíe una solicitud en línea, y le llamamos para confirmar la hora."
+    },
+    {
+      "q": "¿Puedo hacer una cita en línea?",
+      "a": "Envíenos una solicitud en línea, por el chat o por mensaje de texto al (702) 506-4750 con el día y la hora que prefiera, y nuestra recepción le llamará o le enviará un mensaje para confirmar. También puede llamar al (702) 258-4900."
+    },
+    {
+      "q": "¿Atienden sin cita o el mismo día?",
+      "a": "Por lo general podemos atenderle el mismo día, y recibimos pacientes sin cita cuando hay un proveedor disponible. Llamar primero es la mejor manera de que le atiendan pronto."
+    },
+    {
+      "q": "¿Aceptan Medicare?",
+      "a": "Sí. Aceptamos Medicare Original. Para Medicare Advantage, aceptamos planes de Alignment Health Plan, Anthem Blue Cross and Blue Shield, Humana, SCAN Health Plan, Select Health y UnitedHealthcare (incluidos los planes AARP) a través de la red de Intermountain Health. Si tiene otro plan Medicare Advantage, llámenos para verificarlo."
+    },
+    {
+      "q": "¿Qué seguros aceptan?",
+      "a": "Medicare: Medicare Original, más planes Medicare Advantage de Alignment, Anthem, Humana, SCAN, Select Health y UnitedHealthcare a través de la red de Intermountain Health. Obamacare (Ley de Cuidado de Salud a Bajo Precio): Ambetter from SilverSummit. Planes de sindicato y de empleador: Aetna, Anthem Blue Cross Blue Shield, Cigna, Culinary Health Fund, GEHA, PHCS, Prominence, TrustMark, UFCW y UnitedHealthcare. Medicaid: Medicaid directo, Anthem, CareSource, Molina, SilverSummit y UnitedHealthcare. Las consultas con pago propio cuestan $100."
+    },
+    {
+      "q": "¿Qué planes Medicare Advantage aceptan?",
+      "a": "Para Medicare Advantage, aceptamos planes de Alignment Health Plan, Anthem Blue Cross and Blue Shield, Humana, SCAN Health Plan, Select Health y UnitedHealthcare (incluidos los planes AARP) a través de la red de Intermountain Health. Si tiene un plan Medicare Advantage HMO, elija a Niberonofer Dayco, APRN, o a Gerianne Ferrer, FNP-C, de Jurani Clinic como su proveedor de atención primaria. Nuestra recepción le puede ayudar a hacer el cambio."
+    },
+    {
+      "q": "¿Cuál es su horario?",
+      "a": "De lunes a viernes, de 8:00 a.m. a 5:00 p.m. Cerrado sábados y domingos. Fuera de horario, nuestro servicio de contestación atiende su llamada."
+    },
+    {
+      "q": "¿Quién atiende a los niños?",
+      "a": "La Dra. Rosalita Jurani, nuestra pediatra, atiende a recién nacidos, niños y adolescentes hasta los 18 años. El enfermero practicante Dayco atiende a niños desde los 5 años, y la enfermera practicante Ferrer, a adolescentes desde los 12 años."
+    },
+    {
+      "q": "¿Qué debo traer a mi primera consulta?",
+      "a": "Traiga una identificación con foto vigente, su tarjeta del seguro y una lista de sus medicamentos. Por favor, llegue entre 15 y 30 minutos antes."
+    },
+    {
+      "q": "¿Hablan español o tagalo?",
+      "a": "Sí. El personal de recepción habla inglés y español, y el enfermero practicante Dayco habla inglés y tagalo. Ofrecemos ayuda con el idioma sin costo."
+    },
+    {
+      "q": "¿La visita anual de Bienestar de Medicare es lo mismo que un examen físico?",
+      "a": "No. Es una conversación para crear su plan de prevención. Medicare la cubre una vez cada 12 meses, y usted no paga nada si su proveedor acepta la asignación. Medicare Original no cubre los exámenes físicos de rutina. (Fuente: Medicare.gov)"
+    }
+  ],
+  "reviewThemes": [
+    {
+      "title": "“Escuchan y no tienen prisa”",
+      "text": "El comentario más común: los proveedores se toman su tiempo, responden todas las preguntas y explican las cosas con claridad."
+    },
+    {
+      "title": "Personal amable y atento",
+      "text": "Describen a la recepción, los asistentes médicos y las enfermeras como corteses, serviciales y acogedores."
+    },
+    {
+      "title": "Atención rápida y fácil",
+      "text": "Los pacientes mencionan consultas el mismo día y poca espera al llegar."
+    },
+    {
+      "title": "Pacientes por años",
+      "text": "Muchos confían en la clínica para cuidar a su familia desde hace años, algunos por varias generaciones."
+    }
+  ],
+  "insuranceGroups": {
+    "medicare": {
+      "title": "Medicare",
+      "short": "Medicare",
+      "blurb": "Medicare Original, más planes Medicare Advantage a través de la red de Intermountain Health.",
+      "note": "Si tiene un plan Medicare Advantage HMO, elija a Niberonofer Dayco, APRN, o a Gerianne Ferrer, FNP-C, de Jurani Clinic como su proveedor de atención primaria. Nuestra recepción le puede ayudar a hacer el cambio. ¿Tiene otro plan Medicare Advantage? Llámenos para verificarlo.",
+      "labels": {
+        "Medicare": "Medicare Original"
+      }
+    },
+    "aca": {
+      "title": "Ley de Cuidado de Salud a Bajo Precio (Obamacare)",
+      "short": "Obamacare (ACA)",
+      "blurb": "Planes que usted compra por su cuenta en Nevada Health Link.",
+      "note": "¿Tiene otro plan de Nevada Health Link? Llámenos para verificarlo."
+    },
+    "employer": {
+      "title": "Planes de sindicato y de empleador",
+      "short": "Sindicato y empleador",
+      "blurb": "Planes a través de su trabajo, su sindicato o un programa para empleados federales.",
+      "note": "Cada plan de empleador o de sindicato tiene su propia red, así que nuestra recepción confirma su plan antes de la consulta."
+    },
+    "medicaid": {
+      "title": "Medicaid",
+      "short": "Medicaid",
+      "blurb": "Medicaid de Nevada y planes de atención administrada de Medicaid.",
+      "note": "Traiga su tarjeta de Medicaid y la tarjeta de su plan a la consulta.",
+      "labels": {
+        "Medicaid": "Medicaid de Nevada (Medicaid directo)"
+      }
+    },
+    "other": {
+      "title": "Otro",
+      "short": "Otro",
+      "blurb": "Sin seguro, o si decide no usarlo.",
+      "note": "Las consultas con pago propio cuestan $100 para pacientes nuevos y establecidos.",
+      "labels": {
+        "Self-pay ($100 per visit)": "Pago propio: $100 por consulta"
+      }
+    }
+  }
+}

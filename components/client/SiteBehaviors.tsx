@@ -12,7 +12,7 @@ export default function SiteBehaviors() {
       if (t.closest('[data-chat]')) { e.preventDefault(); openChat(); }
     };
     document.addEventListener('click', onClick);
-    if (location.pathname === '/book') openRequest({});
+    if (location.pathname === '/book' || location.pathname === '/es/book') openRequest({});
     return () => document.removeEventListener('click', onClick);
   }, []);
   return null;

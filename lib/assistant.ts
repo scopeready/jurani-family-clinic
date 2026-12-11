@@ -1,8 +1,9 @@
 import { practice, providers, matchInsurance, fmtTime, DAY_NAMES, insuranceGroups } from '@/lib/practice';
 import { submitRequest } from '@/lib/request';
 
-export const EMERGENCY = /(chest pain|can'?t breathe|cannot breathe|trouble breathing|short of breath|stroke|face droop|unconscious|passed out|overdose|severe bleeding|bleeding a lot|heart attack|suicid|kill myself|end my life|hurt myself)/i;
+export const EMERGENCY = /(chest pain|can'?t breathe|cannot breathe|trouble breathing|short of breath|stroke|face droop|unconscious|passed out|overdose|severe bleeding|bleeding a lot|heart attack|suicid|kill myself|end my life|hurt myself|dolor de pecho|dolor en el pecho|no puedo respirar|me falta el aire|derrame cerebral|infarto|ataque al coraz[oó]n|desmay|sobredosis|sangrado (fuerte|mucho)|sangro mucho|matarme|quitarme la vida|hacerme da[nñ]o)/i;
 export const EMERGENCY_REPLY = "If this is an emergency, please call 911 right now or go to the nearest emergency room. For a mental health crisis, call or text 988. I can't give medical advice, but I can help you request a visit when you're safe.";
+export const EMERGENCY_REPLY_ES = 'Si es una emergencia, llame al 911 ahora mismo o vaya a la sala de emergencias más cercana. En una crisis de salud mental, llame o envíe un texto al 988 (pida ayuda en español). No puedo dar consejos médicos, pero cuando esté a salvo le ayudo a pedir una cita.';
 
 export function aiConfigured() { return Boolean(process.env.ANTHROPIC_API_KEY); }
 
@@ -12,7 +13,7 @@ function lvNow() {
 }
 
 /** The Assistant Brief, built from practice.json so it never drifts from the site. */
-export function brief() {
+export function brief(lang: 'en' | 'es' = 'en') {
   const n = lvNow();
   const hours = practice.hours.map((h) => `${h.days.map((d) => DAY_NAMES[d]).join(', ')} ${fmtTime(h.opens)}–${fmtTime(h.closes)}`).join('; ');
   return `You are the friendly virtual front-desk assistant on the website of ${practice.name}, a family medicine clinic in Las Vegas, Nevada. Visitors are often seniors and parents; some hear your replies read aloud. Reply in the visitor's language: English, Spanish or Tagalog.
@@ -32,7 +33,7 @@ RULES:
 3. Write 1 to 3 short sentences in plain, warm language. No markdown, no lists, no emojis.
 4. Your goal is to help them send a visit request. Before calling request_appointment, read back the details and get a clear yes. Afterwards, explain that the front office will call or text to confirm the time, and what to bring. Never promise a specific appointment time.
 5. If they'd rather use the form, call open_request_form. If you're unsure of something, say so and give ${practice.phone}.
-6. You are an AI assistant for the clinic; say so if asked. You can't see medical records or change existing appointments; for cancellations, refills, results or reschedules, give ${practice.phone}.`;
+6. You are an AI assistant for the clinic; say so if asked. You can't see medical records or change existing appointments; for cancellations, refills, results or reschedules, give ${practice.phone}.${lang === 'es' ? '\n7. The visitor is on the Spanish version of the website: answer in Spanish (formal "usted") unless they write in another language. Visit types and insurance names passed to tools stay exactly as listed in English.' : ''}`;
 }
 
 type Tool = { name: string; description: string; input_schema: Record<string, unknown> };
@@ -50,9 +51,9 @@ export const TOOLS: Tool[] = [
 
 export type ClientAction = { type: 'open_request'; visit?: string } | { type: 'requested'; reference: string; visit: string; message: string };
 
-async function runTool(name: string, i: any, actions: ClientAction[]) {
+async function runTool(name: string, i: any, actions: ClientAction[], lang: 'en' | 'es' = 'en') {
   if (name === 'request_appointment') {
-    const r = await submitRequest({ visit: i.visit_type, patientStatus: i.patient_status, forWhom: i.for_whom, provider: i.provider, insurance: i.insurance, days: i.preferred_days, time: i.preferred_time, asap: i.asap, name: i.full_name, phone: i.mobile_phone, contactBy: i.contact_by });
+    const r = await submitRequest({ visit: i.visit_type, patientStatus: i.patient_status, forWhom: i.for_whom, provider: i.provider, insurance: i.insurance, days: i.preferred_days, time: i.preferred_time, asap: i.asap, name: i.full_name, phone: i.mobile_phone, contactBy: i.contact_by, lang });
     if (!r.ok) return { ok: false, error: r.error };
     actions.push({ type: 'requested', reference: r.reference, visit: i.visit_type, message: r.message });
     return { ok: true, reference: r.reference, next_step: r.message, bring: practice.bringSentence };
@@ -66,14 +67,14 @@ async function runTool(name: string, i: any, actions: ClientAction[]) {
 }
 
 /** One assistant turn with tool use. Requires ANTHROPIC_API_KEY (and a signed BAA before real patients use it). */
-export async function chatTurn(history: { role: 'user' | 'assistant'; content: string }[]) {
+export async function chatTurn(history: { role: 'user' | 'assistant'; content: string }[], lang: 'en' | 'es' = 'en') {
   const actions: ClientAction[] = [];
   const messages: any[] = history.slice(-16).map((m) => ({ role: m.role, content: String(m.content).slice(0, 2000) }));
   for (let n = 0; n < 5; n++) {
     const res = await fetch('https://api.anthropic.com/v1/messages', {
       method: 'POST',
       headers: { 'x-api-key': process.env.ANTHROPIC_API_KEY!, 'anthropic-version': '2023-06-01', 'content-type': 'application/json' },
-      body: JSON.stringify({ model: process.env.AI_MODEL || 'claude-sonnet-5-5', max_tokens: 500, system: brief(), tools: TOOLS, messages }),
+      body: JSON.stringify({ model: process.env.AI_MODEL || 'claude-sonnet-5-5', max_tokens: 500, system: brief(lang), tools: TOOLS, messages }),
     });
     if (!res.ok) throw new Error(`AI ${res.status}`);
     const data = await res.json();
@@ -84,7 +85,7 @@ export async function chatTurn(history: { role: 'user' | 'assistant'; content: s
       return { reply: text || `Sorry, could you say that another way? You can also call ${practice.phone}.`, actions };
     }
     const results = [];
-    for (const u of uses) results.push({ type: 'tool_result', tool_use_id: u.id, content: JSON.stringify(await runTool(u.name, u.input || {}, actions)) });
+    for (const u of uses) results.push({ type: 'tool_result', tool_use_id: u.id, content: JSON.stringify(await runTool(u.name, u.input || {}, actions, lang)) });
     messages.push({ role: 'user', content: results });
   }
   return { reply: `Sorry, I got stuck. Please call ${practice.phone} and the front desk will help.`, actions };

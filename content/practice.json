@@ -85,11 +85,12 @@
       "role": "Family nurse practitioner",
       "jobTitle": "Family nurse practitioner",
       "facts": [
-        "Family nurse practitioner (APRN)",
+        "Licensed in Nevada as an advanced practice registered nurse (APRN)",
+        "Earned his medical degree and practiced as a physician and surgeon in the Philippines (Philippine medical license still active)",
         "Sees adults and children age 5 and up",
         "Speaks English and Tagalog"
       ],
-      "bio": "Niberonofer Dayco is a family nurse practitioner at Jurani Clinic who cares for adults and children age 5 and up, and speaks English and Tagalog. Patients often mention Dayco in their testimonials as attentive, thorough and kind.",
+      "bio": "Niberonofer Dayco, APRN, is a family nurse practitioner at Jurani Clinic who cares for adults and children age 5 and up. Before moving to the United States, he earned his medical degree and practiced as a physician and surgeon in the Philippines, where he still holds an active medical license. In Nevada, he is licensed as an advanced practice registered nurse (APRN) and sees patients as a family nurse practitioner. He speaks English and Tagalog.",
       "ages": "Adults, and children age 5 and up",
       "languages": [
         "English",
@@ -349,7 +350,7 @@
       "visit": "Medicare wellness visit",
       "icon": "shield",
       "short": "Screenings and health checks that catch problems early, including Medicare yearly Wellness visits.",
-      "summary": "Jurani Clinic provides preventive care in Las Vegas, including health screenings, risk checks and Medicare yearly Wellness visits, so problems are found early when they're easier to treat. Book online or call to schedule.",
+      "summary": "Jurani Clinic provides preventive care in Las Vegas, including health screenings, risk checks and Medicare yearly Wellness visits, so problems are found early when they're easier to treat. Call or send a request to schedule.",
       "expect": [
         "We review your history and which screenings are due.",
         "You get a personalized prevention plan.",
@@ -370,7 +371,7 @@
       "visit": "Annual physical",
       "icon": "pulse",
       "short": "Head-to-toe annual exams with lab review and a plan you understand.",
-      "summary": "Jurani Clinic offers comprehensive annual physicals in Las Vegas: a head-to-toe exam, a review of your labs and a clear plan for the year ahead. Book online or call to schedule.",
+      "summary": "Jurani Clinic offers comprehensive annual physicals in Las Vegas: a head-to-toe exam, a review of your labs and a clear plan for the year ahead. Call or send a request to schedule.",
       "expect": [
         "We review your history, medications and any concerns.",
         "Your provider does a full exam; lab draws and EKGs can be done right in the office.",

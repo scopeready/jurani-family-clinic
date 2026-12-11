@@ -30,7 +30,8 @@ a{color:inherit}img{display:block;max-width:100%;height:auto}
 .util .wrap{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center;padding:8px max(5vw,18px)}
 .util span{display:inline-flex;gap:7px;align-items:center}.dot{width:9px;height:9px;border-radius:50%;background:#5fd39a;box-shadow:0 0 0 3px rgba(95,211,154,.25)}
 .dot.off{background:#f0a35e;box-shadow:0 0 0 3px rgba(240,163,94,.25)}
-.util .sp{margin-left:auto;display:flex;gap:8px}
+.util .sp{margin-left:auto;display:flex;gap:8px;align-items:center}
+.util .lang{display:inline-flex;align-items:center;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);color:#fff;border-radius:999px;padding:5px 12px;font:700 .85rem Figtree,sans-serif;text-decoration:none;min-height:32px}.util .lang:hover{background:rgba(255,255,255,.2)}
 .util button{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);color:#fff;border-radius:999px;padding:5px 12px;font:700 .85rem Figtree,sans-serif;cursor:pointer;min-height:32px}
 header.top{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 header.top .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,18px)}
