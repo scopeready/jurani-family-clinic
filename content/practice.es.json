@@ -322,7 +322,7 @@
     },
     {
       "q": "¿Qué seguros aceptan?",
-      "a": "Medicare: Medicare Original, más planes Medicare Advantage de Alignment, Anthem, Humana, SCAN, Select Health y UnitedHealthcare a través de la red de Intermountain Health. Obamacare (Ley de Cuidado de Salud a Bajo Precio): Ambetter from SilverSummit. Planes de sindicato y de empleador: Aetna, Anthem Blue Cross Blue Shield, Cigna, Culinary Health Fund, GEHA, PHCS, Prominence, TrustMark, UFCW y UnitedHealthcare. Medicaid: Medicaid directo, Anthem, CareSource, Molina, SilverSummit y UnitedHealthcare. Las consultas con pago propio cuestan $100."
+      "a": "Medicare: Medicare Original, más planes Medicare Advantage de Alignment, Anthem, Humana, SCAN, Select Health y UnitedHealthcare a través de la red de Intermountain Health. Ley del Cuidado de Salud a Bajo Precio (ACA): Ambetter from SilverSummit. Planes de sindicato y de empleador: Aetna, Anthem Blue Cross Blue Shield, Cigna, Culinary Health Fund, GEHA, PHCS, Prominence, TrustMark, UFCW y UnitedHealthcare. Medicaid: Medicaid directo, Anthem, CareSource, Molina, SilverSummit y UnitedHealthcare. Las consultas con pago propio cuestan $100."
     },
     {
       "q": "¿Qué planes Medicare Advantage aceptan?",
@@ -378,8 +378,8 @@
       }
     },
     "aca": {
-      "title": "Ley de Cuidado de Salud a Bajo Precio (Obamacare)",
-      "short": "Obamacare (ACA)",
+      "title": "Ley del Cuidado de Salud a Bajo Precio (ACA)",
+      "short": "Ley del Cuidado de Salud a Bajo Precio (ACA)",
       "blurb": "Planes que usted compra por su cuenta en Nevada Health Link.",
       "note": "¿Tiene otro plan de Nevada Health Link? Llámenos para verificarlo."
     },
@@ -399,8 +399,8 @@
       }
     },
     "other": {
-      "title": "Otro",
-      "short": "Otro",
+      "title": "Pago propio",
+      "short": "Pago propio",
       "blurb": "Sin seguro, o si decide no usarlo.",
       "note": "Las consultas con pago propio cuestan $100 para pacientes nuevos y establecidos.",
       "labels": {

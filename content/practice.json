@@ -468,7 +468,7 @@
     },
     {
       "q": "Which insurance plans do you take?",
-      "a": "Medicare: Original Medicare, plus Medicare Advantage plans from Alignment, Anthem, Humana, SCAN, Select Health and UnitedHealthcare through the Intermountain Health network. Obamacare (Affordable Care Act): Ambetter from SilverSummit. Union and employer plans: Aetna, Anthem Blue Cross Blue Shield, Cigna, Culinary Health Fund, GEHA, PHCS, Prominence, TrustMark, UFCW, UnitedHealthcare. Medicaid: straight Medicaid, Anthem, CareSource, Molina, SilverSummit and UnitedHealthcare. Self-pay visits are $100."
+      "a": "Medicare: Original Medicare, plus Medicare Advantage plans from Alignment, Anthem, Humana, SCAN, Select Health and UnitedHealthcare through the Intermountain Health network. Affordable Care Act (ACA): Ambetter from SilverSummit. Union and employer plans: Aetna, Anthem Blue Cross Blue Shield, Cigna, Culinary Health Fund, GEHA, PHCS, Prominence, TrustMark, UFCW, UnitedHealthcare. Medicaid: straight Medicaid, Anthem, CareSource, Molina, SilverSummit and UnitedHealthcare. Self-pay visits are $100."
     },
     {
       "q": "Which Medicare Advantage plans do you accept?",
@@ -663,8 +663,8 @@
     },
     {
       "key": "aca",
-      "title": "Affordable Care Act (Obamacare)",
-      "short": "Obamacare (ACA)",
+      "title": "Affordable Care Act (ACA)",
+      "short": "Affordable Care Act (ACA)",
       "blurb": "Plans you buy on your own through Nevada Health Link.",
       "plans": [
         {
@@ -757,7 +757,8 @@
     },
     {
       "key": "other",
-      "title": "Other",
+      "title": "Self-pay",
+      "short": "Self-pay",
       "blurb": "No insurance, or choosing not to use it.",
       "plans": [
         {

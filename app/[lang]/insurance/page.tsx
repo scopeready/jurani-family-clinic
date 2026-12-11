@@ -9,7 +9,7 @@ export async function generateMetadata({ params }: LangParams): Promise<Metadata
   const lang = await langOf(params);
   return {
     title: L(lang, 'Insurance We Accept', 'Seguros que aceptamos'),
-    description: L(lang, 'Insurance accepted at Jurani Clinic, by type: Medicare and Medicare Advantage (Intermountain Health network), Obamacare (Ambetter), union and employer plans like Culinary and UFCW, Medicaid, and $100 self-pay.', 'Seguros que acepta Jurani Clinic, por tipo: Medicare y Medicare Advantage (red de Intermountain Health), Obamacare (Ambetter), planes de sindicato y de empleador como Culinary y UFCW, Medicaid y pago propio de $100.'),
+    description: L(lang, 'Insurance accepted at Jurani Clinic, by type: Medicare and Medicare Advantage (Intermountain Health network), Affordable Care Act (ACA) plans from Ambetter, union and employer plans like Culinary and UFCW, Medicaid, and $100 self-pay.', 'Seguros que acepta Jurani Clinic, por tipo: Medicare y Medicare Advantage (red de Intermountain Health), planes de la Ley del Cuidado de Salud a Bajo Precio (ACA) de Ambetter, planes de sindicato y de empleador como Culinary y UFCW, Medicaid y pago propio de $100.'),
     alternates: alternates(lang, '/insurance'),
   };
 }
