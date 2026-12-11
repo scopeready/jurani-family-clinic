@@ -36,6 +36,7 @@ export function MedicareBand({ lang }: { lang: Lang }) {
         <div className="kick">{L(lang, 'Medicare patients welcome', 'Bienvenidos los pacientes con Medicare')}</div>
         <h2 id="mch">{L(lang, 'Turning 65 or already on Medicare? We make it simple.', '¿Cumple 65 o ya tiene Medicare? Se lo hacemos fácil.')}</h2>
         <p className="lede">{L(lang, "We accept Original Medicare, plus Medicare Advantage plans from Alignment, Anthem, Humana, SCAN, Select Health and UnitedHealthcare through the Intermountain Health network. Two preventive visits are built into your Part B benefits, and we'll help you use them.", 'Aceptamos Medicare Original, más planes Medicare Advantage de Alignment, Anthem, Humana, SCAN, Select Health y UnitedHealthcare a través de la red de Intermountain Health. Sus beneficios de la Parte B incluyen dos consultas preventivas, y le ayudamos a usarlas.')}</p>
+        <Assignment lang={lang} />
         <MedicareCards lang={lang} />
         <div className="ctas"><button className="btn btn-c" data-book="Medicare wellness visit">{L(lang, 'Request my Medicare wellness visit', 'Pedir mi visita de Bienestar de Medicare')}</button><Link className="btn btn-o" href={href(lang, '/medicare')}>{L(lang, 'Learn about Medicare visits', 'Conozca las visitas de Medicare')}</Link></div>
         <MedicareSource lang={lang} />
@@ -48,8 +49,8 @@ export function MedicareBand({ lang }: { lang: Lang }) {
 export function MedicareCards({ lang }: { lang: Lang }) {
   return (<>
     <div className="vcards">
-      <div className="vc"><span className="tag">{L(lang, 'New to Medicare', 'Nuevo en Medicare')}</span><h3>{L(lang, '"Welcome to Medicare" visit', 'Consulta preventiva "Bienvenido a Medicare"')}</h3><p>{L(lang, 'Covered once within your first 12 months of Part B. You pay nothing if your provider accepts assignment.', 'Cubierta una vez durante los primeros 12 meses de su Parte B. Usted no paga nada si su proveedor acepta la asignación.')}</p></div>
-      <div className="vc"><span className="tag">{L(lang, 'Every year', 'Cada año')}</span><h3>{L(lang, 'Yearly Wellness visit', 'Visita anual de "Bienestar"')}</h3><p>{L(lang, 'Covered once every 12 months. You pay nothing if your provider accepts assignment.', 'Cubierta una vez cada 12 meses. Usted no paga nada si su proveedor acepta la asignación.')}</p></div>
+      <div className="vc"><span className="tag">{L(lang, 'New to Medicare', 'Nuevo en Medicare')}</span><h3>{L(lang, '"Welcome to Medicare" visit', 'Consulta preventiva "Bienvenido a Medicare"')}</h3><p>{L(lang, 'Covered once within your first 12 months of Part B. With Original Medicare you pay $0, because we accept Medicare assignment.', 'Cubierta una vez durante los primeros 12 meses de su Parte B. Con Medicare Original usted paga $0, porque aceptamos la asignación de Medicare.')}</p></div>
+      <div className="vc"><span className="tag">{L(lang, 'Every year', 'Cada año')}</span><h3>{L(lang, 'Yearly Wellness visit', 'Visita anual de "Bienestar"')}</h3><p>{L(lang, 'Covered once every 12 months. With Original Medicare you pay $0, because we accept Medicare assignment.', 'Cubierta una vez cada 12 meses. Con Medicare Original usted paga $0, porque aceptamos la asignación de Medicare.')}</p></div>
     </div>
     <ul className="chk">
       <li>{L(lang, 'A personalized prevention plan and screening checklist', 'Un plan de prevención personalizado y una lista de exámenes de detección')}</li>
@@ -60,9 +61,15 @@ export function MedicareCards({ lang }: { lang: Lang }) {
   </>);
 }
 
+/** Plain "yes" on Medicare assignment, with what it means for the patient. */
+export function Assignment({ lang }: { lang: Lang }) {
+  const { practice } = content(lang);
+  return <p className="assign"><span className="ok" aria-hidden="true">✓</span><span><b>{practice.assignment.short}</b> {practice.assignment.text}</span></p>;
+}
+
 export function MedicareSource({ lang }: { lang: Lang }) {
-  if (lang === 'es') return <p className="src">Bueno saber: son consultas para planear su prevención, no un examen físico completo, y Medicare Original no cubre los exámenes físicos de rutina. Las pruebas adicionales durante la consulta pueden tener costo.<br />Fuente: <a href="https://es.medicare.gov/coverage/yearly-wellness-visits">Medicare.gov, visita anual de &quot;Bienestar&quot;</a> y <a href="https://es.medicare.gov/coverage/welcome-to-medicare-preventive-visit">consulta preventiva &quot;Bienvenido a Medicare&quot;</a>.</p>;
-  return <p className="src">Good to know: these are prevention-planning visits, not a full physical, and Original Medicare doesn&apos;t cover routine physicals. Extra tests during the visit may have costs.<br />Source: <a href="https://www.medicare.gov/coverage/yearly-wellness-visits">Medicare.gov, Yearly &quot;Wellness&quot; visits</a> and <a href="https://www.medicare.gov/coverage/welcome-to-medicare-preventive-visit">&quot;Welcome to Medicare&quot; preventive visit</a>.</p>;
+  if (lang === 'es') return <p className="src">Bueno saber: son consultas para planear su prevención, no un examen físico completo, y Medicare Original no cubre los exámenes físicos de rutina. Las pruebas adicionales durante la consulta pueden tener costo.<br />Fuente: <a href="https://es.medicare.gov/coverage/yearly-wellness-visits">Medicare.gov, visita anual de &quot;Bienestar&quot;</a> y <a href="https://es.medicare.gov/coverage/welcome-to-medicare-preventive-visit">consulta preventiva &quot;Bienvenido a Medicare&quot;</a>. Qué significa la asignación: <a href="https://es.medicare.gov/basics/costs/medicare-costs/provider-accept-medicare">Medicare.gov</a>. Nuestra asignación: datos de médicos y profesionales clínicos de Medicare en <a href="https://data.cms.gov/provider-data/dataset/mj5m-pzi6">Data.CMS.gov</a>, diciembre de 2026.</p>;
+  return <p className="src">Good to know: these are prevention-planning visits, not a full physical, and Original Medicare doesn&apos;t cover routine physicals. Extra tests during the visit may have costs.<br />Source: <a href="https://www.medicare.gov/coverage/yearly-wellness-visits">Medicare.gov, Yearly &quot;Wellness&quot; visits</a> and <a href="https://www.medicare.gov/coverage/welcome-to-medicare-preventive-visit">&quot;Welcome to Medicare&quot; preventive visit</a>. What assignment means: <a href="https://www.medicare.gov/basics/costs/medicare-costs/provider-accept-medicare">Medicare.gov</a>. Our assignment status: Medicare&apos;s Doctors and Clinicians data on <a href="https://data.cms.gov/provider-data/dataset/mj5m-pzi6">Data.CMS.gov</a>, December 2026.</p>;
 }
 
 export function ProvidersGrid({ lang, heading = true }: { lang: Lang; heading?: boolean }) {

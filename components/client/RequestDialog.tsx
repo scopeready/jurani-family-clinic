@@ -74,7 +74,7 @@ export default function RequestDialog(p: Props) {
         {step === 1 && (<>
           <h3>{L(lang, "What's the visit for?", '¿Para qué es la consulta?')}</h3><p className="sub">{steps(1)} · {L(lang, 'Pick the closest match. Our front office calls or texts you to confirm the time.', 'Elija la opción más parecida. Nuestra recepción le llama o le escribe para confirmar la hora.')}</p>
           <div className="vgrid2">{p.visitTypes.map((v) => <button key={v.name} className="vopt" aria-pressed={v.name === visit} onClick={() => { setVisit(v.name); if (v.name === 'Well-child exam') setForWhom('child'); setStep(2); }}>{v.label}<small>{v.hint}</small></button>)}</div>
-          <p className="sub" style={{ marginTop: 14 }}>{L(lang, '*You pay nothing for the Medicare yearly Wellness visit if your provider accepts assignment (Medicare.gov).', '*No paga nada por la visita anual de Bienestar de Medicare si su proveedor acepta la asignación (Medicare.gov).')}</p>
+          <p className="sub" style={{ marginTop: 14 }}>{L(lang, '*We accept Medicare assignment, so with Original Medicare you pay $0 for your yearly Wellness visit (Medicare.gov).', '*Aceptamos la asignación de Medicare, así que con Medicare Original usted paga $0 por su visita anual de Bienestar (Medicare.gov).')}</p>
         </>)}
         {step === 2 && (<>
           <h3>{L(lang, 'A little about the patient', 'Un poco sobre el paciente')}</h3><p className="sub">{steps(2)} · {visitLabel(visit)}</p>

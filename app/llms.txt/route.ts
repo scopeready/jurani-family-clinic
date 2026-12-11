@@ -13,6 +13,7 @@ export function GET() {
 - Services: ${services.map((s) => s.name).join(', ')}, Medicare "Welcome to Medicare" and yearly Wellness visits.
 - Ages: Dr. Rosalita Jurani (pediatrician) sees newborns to age 18; the family nurse practitioners see adults and older children.
 - Insurance accepted, by category: ${insuranceGroups.map((g) => `${g.title}: ${g.plans.map((x) => x.label).join(', ')}`).join('. ')}. ${practice.maText}
+- Medicare assignment: ${practice.assignment.short} ${practice.assignment.text} ${practice.assignment.verified}
 - Appointments: no online self-scheduling. Request a visit at ${siteUrl}/book, call ${practice.phone} or text ${practice.textPhone}; the front office calls or texts back to confirm. Same-day visits are usually available; walk-ins are welcome when a provider is free.
 - Languages: English, Spanish (front office) and Tagalog (nurse practitioner Dayco).
 - Spanish website: every page is also available in Spanish at ${siteUrl}/es (for example ${siteUrl}/es/insurance).

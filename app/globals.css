@@ -85,6 +85,8 @@ nav.main.open{display:grid;position:absolute;left:0;right:0;top:100%;background:
 .vc h3{font-size:1.15rem;margin-bottom:.4em}.vc p{margin:0;color:#d6e8e5;font-size:1rem}.vc .tag{display:inline-block;background:var(--gold);color:#2a1a05;font:800 .85rem Figtree,sans-serif;padding:4px 10px;border-radius:999px;margin-bottom:10px}
 .chk{list-style:none;padding:0;margin:0 0 26px;display:grid;gap:9px}.chk li{display:flex;gap:10px}.chk li::before{content:"";flex:none;width:22px;height:22px;margin-top:3px;border-radius:50%;background:#5fd39a url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23093a43' stroke-width='3'%3E%3Cpath d='m6 12 4 4 8-8'/%3E%3C/svg%3E") center/14px no-repeat}
 .mc figure{margin:0;border-radius:26px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}.mc figure img{aspect-ratio:4/4.4;object-fit:cover;width:100%}
+.assign{display:flex;gap:12px;align-items:flex-start;background:var(--card);border:2px solid var(--teal);border-radius:14px;padding:14px 16px;margin:18px 0;color:var(--ink);line-height:1.5}
+.assign .ok{flex:none;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--teal);color:#fff;font-weight:800}
 .mc .src{color:#a8c8c4}.mc .src a{color:#d6e8e5}
 @media(max-width:900px){.mcg{grid-template-columns:1fr}.mc figure{order:-1}.mc figure img{aspect-ratio:16/10}}@media(max-width:560px){.vcards{grid-template-columns:1fr}}
 .pgrid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:18px;margin-top:34px}

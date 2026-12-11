@@ -360,7 +360,7 @@
       "faqs": [
         {
           "q": "Is a Medicare yearly Wellness visit the same as a physical?",
-          "a": "No. It's a conversation-based visit to build your prevention plan, covered once every 12 months, and you pay nothing if your provider accepts assignment. Original Medicare doesn't cover routine physicals. (Source: Medicare.gov)"
+          "a": "No. It's a conversation-based visit to build your prevention plan, covered once every 12 months. With Original Medicare you pay nothing for it, because we accept Medicare assignment. Original Medicare doesn't cover routine physicals. (Source: Medicare.gov)"
         }
       ]
     },
@@ -492,7 +492,7 @@
     },
     {
       "q": "Is the Medicare yearly Wellness visit the same as a physical?",
-      "a": "No. It is a conversation-based visit to build your prevention plan, covered once every 12 months, and you pay nothing if your provider accepts assignment. Original Medicare doesn’t cover routine physicals. (Source: Medicare.gov)"
+      "a": "No. It is a conversation-based visit to build your prevention plan, covered once every 12 months. With Original Medicare you pay nothing for it, because we accept Medicare assignment. Original Medicare doesn’t cover routine physicals. (Source: Medicare.gov)"
     }
   ],
   "reviewThemes": [
@@ -621,6 +621,11 @@
   },
   "story": "Jurani Clinic was started in the 1980s by Dr. Rosalita Jurani and her husband. Since 2016 it has been owned and run by the current team, with Dr. Jurani still caring for the clinic’s youngest patients.",
   "bringSentence": "a valid photo ID, your insurance card and a list of your medications",
+  "assignment": {
+    "short": "We accept Medicare assignment.",
+    "text": "For Original Medicare, that means we take the Medicare-approved amount as full payment for covered services. You pay only your Medicare deductible and coinsurance, and we send your claim to Medicare for you at no charge.",
+    "verified": "Medicare lists Niberonofer Dayco, APRN, Gerianne Ferrer, FNP-C, and the Jurani LLC group as accepting the Medicare-approved amount as payment in full (CMS Doctors and Clinicians file on Data.CMS.gov, checked December 10, 2026)."
+  },
   "maNetwork": "Intermountain Health",
   "maText": "For Medicare Advantage, we accept plans from Alignment Health Plan, Anthem Blue Cross and Blue Shield, Humana, SCAN Health Plan, Select Health and UnitedHealthcare (including AARP plans) through the Intermountain Health network.",
   "maPcpNote": "With a Medicare Advantage HMO, choose Niberonofer Dayco, APRN, or Gerianne Ferrer, FNP-C, at Jurani Clinic as your primary care provider. Our front office can help you make the change.",
@@ -628,7 +633,7 @@
     {
       "key": "medicare",
       "title": "Medicare",
-      "blurb": "Original Medicare, plus Medicare Advantage plans through the Intermountain Health network.",
+      "blurb": "Original Medicare (we accept Medicare assignment), plus Medicare Advantage plans through the Intermountain Health network.",
       "plans": [
         {
           "label": "Original Medicare",

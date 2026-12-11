@@ -11,6 +11,10 @@
     "Una lista de sus medicamentos"
   ],
   "bringSentence": "una identificación con foto vigente, su tarjeta del seguro y una lista de sus medicamentos",
+  "assignment": {
+    "short": "Aceptamos la asignación de Medicare.",
+    "text": "Con Medicare Original, esto significa que aceptamos la cantidad aprobada por Medicare como pago total de los servicios cubiertos. Usted solo paga su deducible y su coseguro de Medicare, y nosotros enviamos su reclamación a Medicare sin costo para usted."
+  },
   "maText": "Para Medicare Advantage, aceptamos planes de Alignment Health Plan, Anthem Blue Cross and Blue Shield, Humana, SCAN Health Plan, Select Health y UnitedHealthcare (incluidos los planes AARP) a través de la red de Intermountain Health.",
   "maPcpNote": "Si tiene un plan Medicare Advantage HMO, elija a Niberonofer Dayco, APRN, o a Gerianne Ferrer, FNP-C, de Jurani Clinic como su proveedor de atención primaria. Nuestra recepción le puede ayudar a hacer el cambio.",
   "selfPay": {
@@ -186,7 +190,7 @@
       "faqs": [
         {
           "q": "¿La visita anual de Bienestar de Medicare es lo mismo que un examen físico?",
-          "a": "No. Es una conversación para crear su plan de prevención. Medicare la cubre una vez cada 12 meses, y usted no paga nada si su proveedor acepta la asignación. Medicare Original no cubre los exámenes físicos de rutina. (Fuente: Medicare.gov)"
+          "a": "No. Es una conversación para crear su plan de prevención. Medicare la cubre una vez cada 12 meses. Con Medicare Original, usted no paga nada por ella, porque aceptamos la asignación de Medicare. Medicare Original no cubre los exámenes físicos de rutina. (Fuente: Medicare.gov)"
         }
       ]
     },
@@ -346,7 +350,7 @@
     },
     {
       "q": "¿La visita anual de Bienestar de Medicare es lo mismo que un examen físico?",
-      "a": "No. Es una conversación para crear su plan de prevención. Medicare la cubre una vez cada 12 meses, y usted no paga nada si su proveedor acepta la asignación. Medicare Original no cubre los exámenes físicos de rutina. (Fuente: Medicare.gov)"
+      "a": "No. Es una conversación para crear su plan de prevención. Medicare la cubre una vez cada 12 meses. Con Medicare Original, usted no paga nada por ella, porque aceptamos la asignación de Medicare. Medicare Original no cubre los exámenes físicos de rutina. (Fuente: Medicare.gov)"
     }
   ],
   "reviewThemes": [
@@ -371,7 +375,7 @@
     "medicare": {
       "title": "Medicare",
       "short": "Medicare",
-      "blurb": "Medicare Original, más planes Medicare Advantage a través de la red de Intermountain Health.",
+      "blurb": "Medicare Original (aceptamos la asignación de Medicare), más planes Medicare Advantage a través de la red de Intermountain Health.",
       "note": "Si tiene un plan Medicare Advantage HMO, elija a Niberonofer Dayco, APRN, o a Gerianne Ferrer, FNP-C, de Jurani Clinic como su proveedor de atención primaria. Nuestra recepción le puede ayudar a hacer el cambio. ¿Tiene otro plan Medicare Advantage? Llámenos para verificarlo.",
       "labels": {
         "Medicare": "Medicare Original"

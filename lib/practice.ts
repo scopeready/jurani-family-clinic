@@ -72,6 +72,7 @@ export function content(lang: Lang): Content {
       ...practice,
       tagline: ES.tagline, description: ES.description, yearsLabel: ES.yearsLabel, story: ES.story, afterHours: ES.afterHours,
       arrive: ES.arrive, bring: ES.bring, bringSentence: ES.bringSentence, maText: ES.maText, maPcpNote: ES.maPcpNote,
+      assignment: { ...practice.assignment, ...ES.assignment },
       selfPay: { ...practice.selfPay, text: ES.selfPay.text }, faqs: ES.faqs, reviewThemes: ES.reviewThemes,
       rating: { ...practice.rating, source: ES.rating.source },
       visitTypes: withLabels(data.visitTypes, ES.visitTypes as Record<string, { label: string; hint: string }>),
